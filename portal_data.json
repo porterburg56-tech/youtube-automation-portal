@@ -331,18 +331,18 @@
     {
       "date": "2026-11-28",
       "ch1_views": 0,
-      "ch2_views": 299,
+      "ch2_views": 297,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 299
+      "total_views": 297
     },
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 299,
+      "ch2_views": 297,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 299
+      "total_views": 297
     }
   ],
   "channels": {
@@ -1238,15 +1238,15 @@
         },
         {
           "date": "2026-11-28",
-          "views": 9,
+          "views": 7,
           "uploads": 2,
-          "cumulative_views": 299
+          "cumulative_views": 297
         },
         {
           "date": "2026-11-29",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 299
+          "cumulative_views": 297
         }
       ],
       "videos": [
@@ -1271,7 +1271,7 @@
           "youtube_id": "tH3EJWR60E4",
           "title": "Caramel Puff Pastry Baked Apples \ud83c\udf4e",
           "tiktok_views": 47300,
-          "youtube_views": 8,
+          "youtube_views": 6,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/tH3EJWR60E4/hqdefault.jpg",
@@ -3001,6 +3001,16 @@
       ],
       "runs": [
         {
+          "id": 200,
+          "channel_id": "channel_4",
+          "slot": 1,
+          "run_date": "2026-11-29",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-11-29T23:17:52.898645+00:00"
+        },
+        {
           "id": 199,
           "channel_id": "channel_4",
           "slot": 3,
@@ -3189,16 +3199,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-11-23T09:18:11.085957+00:00"
-        },
-        {
-          "id": 180,
-          "channel_id": "channel_4",
-          "slot": 2,
-          "run_date": "2026-11-23",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-11-23T02:55:37.888143+00:00"
         }
       ]
     }
@@ -3225,7 +3225,7 @@
       "youtube_id": "tH3EJWR60E4",
       "title": "Caramel Puff Pastry Baked Apples \ud83c\udf4e",
       "tiktok_views": 47300,
-      "youtube_views": 8,
+      "youtube_views": 6,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/tH3EJWR60E4/hqdefault.jpg",
@@ -5722,5 +5722,5 @@
       "created_at": "2026-11-23T10:12:56.864689+00:00"
     }
   ],
-  "last_updated": "2026-11-29T23:06:53.234762+00:00"
+  "last_updated": "2026-11-29T23:17:57.064721+00:00"
 }
