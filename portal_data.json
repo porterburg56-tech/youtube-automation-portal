@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 463,
-    "total_views": 141476,
+    "total_views": 141479,
     "total_likes": 17,
     "total_subscribers": 88,
     "channels_count": 4,
@@ -354,7 +354,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 979,
+      "total_views": 982,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -2396,6 +2396,16 @@
       ],
       "runs": [
         {
+          "id": 205,
+          "channel_id": "channel_3",
+          "slot": 2,
+          "run_date": "2026-11-29",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-11-29T03:03:36.135734+00:00"
+        },
+        {
           "id": 204,
           "channel_id": "channel_3",
           "slot": 1,
@@ -2584,16 +2594,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-11-22T22:27:36.044988+00:00"
-        },
-        {
-          "id": 185,
-          "channel_id": "channel_3",
-          "slot": 3,
-          "run_date": "2026-11-22",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-11-22T07:58:43.887342+00:00"
         }
       ]
     },
@@ -4747,7 +4747,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 979,
+    "total_views": 982,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5476,7 +5476,7 @@
   },
   "kpis": {
     "total_uploads": 463,
-    "total_views": 141476,
+    "total_views": 141479,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5708,5 +5708,5 @@
       "created_at": "2026-11-22T09:16:15.878220+00:00"
     }
   ],
-  "last_updated": "2026-11-29T02:53:35.987776+00:00"
+  "last_updated": "2026-11-29T03:03:39.765525+00:00"
 }
