@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 464,
-    "total_views": 141496,
+    "total_views": 141503,
     "total_likes": 17,
     "total_subscribers": 88,
     "channels_count": 4,
@@ -154,35 +154,35 @@
     },
     {
       "date": "2026-11-01",
-      "ch1_views": 183,
+      "ch1_views": 184,
       "ch2_views": 0,
       "ch3_views": 185,
       "ch4_views": 0,
-      "total_views": 368
+      "total_views": 369
     },
     {
       "date": "2026-11-02",
-      "ch1_views": 186,
+      "ch1_views": 187,
       "ch2_views": 0,
       "ch3_views": 218,
       "ch4_views": 0,
-      "total_views": 404
+      "total_views": 405
     },
     {
       "date": "2026-11-03",
-      "ch1_views": 203,
+      "ch1_views": 204,
       "ch2_views": 0,
       "ch3_views": 226,
       "ch4_views": 0,
-      "total_views": 429
+      "total_views": 430
     },
     {
       "date": "2026-11-04",
-      "ch1_views": 209,
+      "ch1_views": 210,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 209
+      "total_views": 210
     },
     {
       "date": "2026-11-07",
@@ -210,11 +210,11 @@
     },
     {
       "date": "2026-11-10",
-      "ch1_views": 232,
+      "ch1_views": 233,
       "ch2_views": 117,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 349
+      "total_views": 350
     },
     {
       "date": "2026-11-11",
@@ -258,11 +258,11 @@
     },
     {
       "date": "2026-11-16",
-      "ch1_views": 235,
+      "ch1_views": 236,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 235
+      "total_views": 236
     },
     {
       "date": "2026-11-17",
@@ -331,18 +331,18 @@
     {
       "date": "2026-11-28",
       "ch1_views": 0,
-      "ch2_views": 297,
+      "ch2_views": 300,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 297
+      "total_views": 300
     },
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 297,
+      "ch2_views": 300,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 297
+      "total_views": 300
     }
   ],
   "channels": {
@@ -429,39 +429,39 @@
         },
         {
           "date": "2026-11-01",
-          "views": 127,
+          "views": 128,
           "uploads": 3,
-          "cumulative_views": 183
+          "cumulative_views": 184
         },
         {
           "date": "2026-11-02",
           "views": 3,
           "uploads": 3,
-          "cumulative_views": 186
+          "cumulative_views": 187
         },
         {
           "date": "2026-11-03",
           "views": 17,
           "uploads": 3,
-          "cumulative_views": 203
+          "cumulative_views": 204
         },
         {
           "date": "2026-11-04",
           "views": 6,
           "uploads": 2,
-          "cumulative_views": 209
+          "cumulative_views": 210
         },
         {
           "date": "2026-11-10",
           "views": 23,
           "uploads": 1,
-          "cumulative_views": 232
+          "cumulative_views": 233
         },
         {
           "date": "2026-11-16",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 235
+          "cumulative_views": 236
         }
       ],
       "videos": [
@@ -626,7 +626,7 @@
           "youtube_id": "TzwyYFLz8_U",
           "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
           "tiktok_views": 4477,
-          "youtube_views": 106,
+          "youtube_views": 107,
           "youtube_likes": 1,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -1238,15 +1238,15 @@
         },
         {
           "date": "2026-11-28",
-          "views": 7,
+          "views": 10,
           "uploads": 2,
-          "cumulative_views": 297
+          "cumulative_views": 300
         },
         {
           "date": "2026-11-29",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 297
+          "cumulative_views": 300
         }
       ],
       "videos": [
@@ -1271,7 +1271,7 @@
           "youtube_id": "tH3EJWR60E4",
           "title": "Caramel Puff Pastry Baked Apples \ud83c\udf4e",
           "tiktok_views": 47300,
-          "youtube_views": 6,
+          "youtube_views": 9,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/tH3EJWR60E4/hqdefault.jpg",
@@ -1673,6 +1673,16 @@
       ],
       "runs": [
         {
+          "id": 286,
+          "channel_id": "channel_2",
+          "slot": 2,
+          "run_date": "2026-11-30",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-11-30T03:12:27.842836+00:00"
+        },
+        {
           "id": 285,
           "channel_id": "channel_2",
           "slot": 1,
@@ -1861,16 +1871,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-11-26T09:08:49.386274+00:00"
-        },
-        {
-          "id": 266,
-          "channel_id": "channel_2",
-          "slot": 2,
-          "run_date": "2026-11-26",
-          "status": "success",
-          "video_id": "ehPCgAm6iKg",
-          "error_message": null,
-          "created_at": "2026-11-26T04:12:09.067849+00:00"
         }
       ]
     },
@@ -1890,7 +1890,7 @@
       "category": "Nail Art & ASMR Transformations",
       "subscribers": 76,
       "total_uploads": 104,
-      "total_views": 136686,
+      "total_views": 136693,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -3225,7 +3225,7 @@
       "youtube_id": "tH3EJWR60E4",
       "title": "Caramel Puff Pastry Baked Apples \ud83c\udf4e",
       "tiktok_views": 47300,
-      "youtube_views": 6,
+      "youtube_views": 9,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/tH3EJWR60E4/hqdefault.jpg",
@@ -3855,7 +3855,7 @@
       "youtube_id": "TzwyYFLz8_U",
       "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
       "tiktok_views": 4477,
-      "youtube_views": 106,
+      "youtube_views": 107,
       "youtube_likes": 1,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -4828,39 +4828,39 @@
       },
       {
         "date": "2026-11-01",
-        "views": 127,
+        "views": 128,
         "uploads": 3,
-        "cumulative_views": 183
+        "cumulative_views": 184
       },
       {
         "date": "2026-11-02",
         "views": 3,
         "uploads": 3,
-        "cumulative_views": 186
+        "cumulative_views": 187
       },
       {
         "date": "2026-11-03",
         "views": 17,
         "uploads": 3,
-        "cumulative_views": 203
+        "cumulative_views": 204
       },
       {
         "date": "2026-11-04",
         "views": 6,
         "uploads": 2,
-        "cumulative_views": 209
+        "cumulative_views": 210
       },
       {
         "date": "2026-11-10",
         "views": 23,
         "uploads": 1,
-        "cumulative_views": 232
+        "cumulative_views": 233
       },
       {
         "date": "2026-11-16",
         "views": 3,
         "uploads": 1,
-        "cumulative_views": 235
+        "cumulative_views": 236
       }
     ],
     "videos": [
@@ -5025,7 +5025,7 @@
         "youtube_id": "TzwyYFLz8_U",
         "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
         "tiktok_views": 4477,
-        "youtube_views": 106,
+        "youtube_views": 107,
         "youtube_likes": 1,
         "youtube_comments": 0,
         "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -5490,7 +5490,7 @@
   },
   "kpis": {
     "total_uploads": 464,
-    "total_views": 141496,
+    "total_views": 141503,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5722,5 +5722,5 @@
       "created_at": "2026-11-23T10:12:56.864689+00:00"
     }
   ],
-  "last_updated": "2026-11-29T23:17:57.064721+00:00"
+  "last_updated": "2026-11-30T03:12:32.886885+00:00"
 }
