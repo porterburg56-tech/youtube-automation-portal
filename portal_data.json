@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 464,
-    "total_views": 141505,
+    "total_views": 141520,
     "total_likes": 17,
     "total_subscribers": 88,
     "channels_count": 4,
@@ -146,43 +146,43 @@
     },
     {
       "date": "2026-10-31",
-      "ch1_views": 56,
+      "ch1_views": 57,
       "ch2_views": 0,
       "ch3_views": 141,
       "ch4_views": 0,
-      "total_views": 197
+      "total_views": 198
     },
     {
       "date": "2026-11-01",
-      "ch1_views": 184,
+      "ch1_views": 185,
       "ch2_views": 0,
       "ch3_views": 185,
       "ch4_views": 0,
-      "total_views": 369
+      "total_views": 370
     },
     {
       "date": "2026-11-02",
-      "ch1_views": 187,
+      "ch1_views": 188,
       "ch2_views": 0,
       "ch3_views": 218,
       "ch4_views": 0,
-      "total_views": 405
+      "total_views": 406
     },
     {
       "date": "2026-11-03",
-      "ch1_views": 204,
+      "ch1_views": 205,
       "ch2_views": 0,
       "ch3_views": 226,
       "ch4_views": 0,
-      "total_views": 430
+      "total_views": 431
     },
     {
       "date": "2026-11-04",
-      "ch1_views": 210,
+      "ch1_views": 211,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 210
+      "total_views": 211
     },
     {
       "date": "2026-11-07",
@@ -210,11 +210,11 @@
     },
     {
       "date": "2026-11-10",
-      "ch1_views": 233,
+      "ch1_views": 234,
       "ch2_views": 117,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 350
+      "total_views": 351
     },
     {
       "date": "2026-11-11",
@@ -258,11 +258,11 @@
     },
     {
       "date": "2026-11-16",
-      "ch1_views": 236,
+      "ch1_views": 237,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 236
+      "total_views": 237
     },
     {
       "date": "2026-11-17",
@@ -339,10 +339,10 @@
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 301,
+      "ch2_views": 302,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 301
+      "total_views": 302
     }
   ],
   "channels": {
@@ -423,45 +423,45 @@
         },
         {
           "date": "2026-10-31",
-          "views": 11,
+          "views": 12,
           "uploads": 3,
-          "cumulative_views": 56
+          "cumulative_views": 57
         },
         {
           "date": "2026-11-01",
           "views": 128,
           "uploads": 3,
-          "cumulative_views": 184
+          "cumulative_views": 185
         },
         {
           "date": "2026-11-02",
           "views": 3,
           "uploads": 3,
-          "cumulative_views": 187
+          "cumulative_views": 188
         },
         {
           "date": "2026-11-03",
           "views": 17,
           "uploads": 3,
-          "cumulative_views": 204
+          "cumulative_views": 205
         },
         {
           "date": "2026-11-04",
           "views": 6,
           "uploads": 2,
-          "cumulative_views": 210
+          "cumulative_views": 211
         },
         {
           "date": "2026-11-10",
           "views": 23,
           "uploads": 1,
-          "cumulative_views": 233
+          "cumulative_views": 234
         },
         {
           "date": "2026-11-16",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 236
+          "cumulative_views": 237
         }
       ],
       "videos": [
@@ -668,7 +668,7 @@
           "youtube_id": "D-dVq2kDg80",
           "title": "This Is Every Tired Dad in America \ud83d\ude2d\ud83d\ude02",
           "tiktok_views": 4871,
-          "youtube_views": 2,
+          "youtube_views": 3,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/D-dVq2kDg80/hqdefault.jpg",
@@ -1105,7 +1105,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
       "total_uploads": 181,
-      "total_views": 2250,
+      "total_views": 2265,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1244,9 +1244,9 @@
         },
         {
           "date": "2026-11-29",
-          "views": 1,
+          "views": 2,
           "uploads": 1,
-          "cumulative_views": 301
+          "cumulative_views": 302
         }
       ],
       "videos": [
@@ -1257,7 +1257,7 @@
           "youtube_id": "NFpwxKBve6s",
           "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
           "tiktok_views": 829,
-          "youtube_views": 1,
+          "youtube_views": 2,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -1673,6 +1673,36 @@
       ],
       "runs": [
         {
+          "id": 289,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-11-30",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-11-30T09:25:42.313334+00:00"
+        },
+        {
+          "id": 288,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-11-30",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-11-30T09:25:21.600435+00:00"
+        },
+        {
+          "id": 287,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-11-30",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-11-30T09:25:00.495770+00:00"
+        },
+        {
           "id": 286,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1841,36 +1871,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-11-27T00:13:51.015143+00:00"
-        },
-        {
-          "id": 269,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-26",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-26T09:09:33.793153+00:00"
-        },
-        {
-          "id": 268,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-26",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-26T09:09:11.237167+00:00"
-        },
-        {
-          "id": 267,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-26",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-26T09:08:49.386274+00:00"
         }
       ]
     },
@@ -3211,7 +3211,7 @@
       "youtube_id": "NFpwxKBve6s",
       "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
       "tiktok_views": 829,
-      "youtube_views": 1,
+      "youtube_views": 2,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -3939,7 +3939,7 @@
       "youtube_id": "D-dVq2kDg80",
       "title": "This Is Every Tired Dad in America \ud83d\ude2d\ud83d\ude02",
       "tiktok_views": 4871,
-      "youtube_views": 2,
+      "youtube_views": 3,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/D-dVq2kDg80/hqdefault.jpg",
@@ -4822,45 +4822,45 @@
       },
       {
         "date": "2026-10-31",
-        "views": 11,
+        "views": 12,
         "uploads": 3,
-        "cumulative_views": 56
+        "cumulative_views": 57
       },
       {
         "date": "2026-11-01",
         "views": 128,
         "uploads": 3,
-        "cumulative_views": 184
+        "cumulative_views": 185
       },
       {
         "date": "2026-11-02",
         "views": 3,
         "uploads": 3,
-        "cumulative_views": 187
+        "cumulative_views": 188
       },
       {
         "date": "2026-11-03",
         "views": 17,
         "uploads": 3,
-        "cumulative_views": 204
+        "cumulative_views": 205
       },
       {
         "date": "2026-11-04",
         "views": 6,
         "uploads": 2,
-        "cumulative_views": 210
+        "cumulative_views": 211
       },
       {
         "date": "2026-11-10",
         "views": 23,
         "uploads": 1,
-        "cumulative_views": 233
+        "cumulative_views": 234
       },
       {
         "date": "2026-11-16",
         "views": 3,
         "uploads": 1,
-        "cumulative_views": 236
+        "cumulative_views": 237
       }
     ],
     "videos": [
@@ -5067,7 +5067,7 @@
         "youtube_id": "D-dVq2kDg80",
         "title": "This Is Every Tired Dad in America \ud83d\ude2d\ud83d\ude02",
         "tiktok_views": 4871,
-        "youtube_views": 2,
+        "youtube_views": 3,
         "youtube_likes": 0,
         "youtube_comments": 0,
         "thumbnail": "https://i.ytimg.com/vi/D-dVq2kDg80/hqdefault.jpg",
@@ -5490,7 +5490,7 @@
   },
   "kpis": {
     "total_uploads": 464,
-    "total_views": 141505,
+    "total_views": 141520,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5722,5 +5722,5 @@
       "created_at": "2026-11-24T03:14:16.411050+00:00"
     }
   ],
-  "last_updated": "2026-11-30T04:26:30.096696+00:00"
+  "last_updated": "2026-11-30T09:25:46.975708+00:00"
 }
