@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 464,
-    "total_views": 141498,
+    "total_views": 141505,
     "total_likes": 17,
     "total_subscribers": 88,
     "channels_count": 4,
@@ -339,10 +339,10 @@
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 300,
+      "ch2_views": 301,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 300
+      "total_views": 301
     }
   ],
   "channels": {
@@ -888,6 +888,16 @@
       ],
       "runs": [
         {
+          "id": 243,
+          "channel_id": "channel_1",
+          "slot": 2,
+          "run_date": "2026-11-30",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-11-30T04:26:25.965994+00:00"
+        },
+        {
           "id": 242,
           "channel_id": "channel_1",
           "slot": 1,
@@ -1076,16 +1086,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-11-24T03:14:16.411050+00:00"
-        },
-        {
-          "id": 223,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-11-23",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-23T10:12:56.864689+00:00"
         }
       ]
     },
@@ -1244,9 +1244,9 @@
         },
         {
           "date": "2026-11-29",
-          "views": 0,
+          "views": 1,
           "uploads": 1,
-          "cumulative_views": 300
+          "cumulative_views": 301
         }
       ],
       "videos": [
@@ -1257,7 +1257,7 @@
           "youtube_id": "NFpwxKBve6s",
           "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
           "tiktok_views": 829,
-          "youtube_views": 0,
+          "youtube_views": 1,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -1890,7 +1890,7 @@
       "category": "Nail Art & ASMR Transformations",
       "subscribers": 76,
       "total_uploads": 104,
-      "total_views": 136686,
+      "total_views": 136693,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -3211,7 +3211,7 @@
       "youtube_id": "NFpwxKBve6s",
       "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
       "tiktok_views": 829,
-      "youtube_views": 0,
+      "youtube_views": 1,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -5287,6 +5287,16 @@
     ],
     "runs": [
       {
+        "id": 243,
+        "channel_id": "channel_1",
+        "slot": 2,
+        "run_date": "2026-11-30",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-11-30T04:26:25.965994+00:00"
+      },
+      {
         "id": 242,
         "channel_id": "channel_1",
         "slot": 1,
@@ -5475,22 +5485,12 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-11-24T03:14:16.411050+00:00"
-      },
-      {
-        "id": 223,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-11-23",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-11-23T10:12:56.864689+00:00"
       }
     ]
   },
   "kpis": {
     "total_uploads": 464,
-    "total_views": 141498,
+    "total_views": 141505,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5521,6 +5521,16 @@
     }
   },
   "runs": [
+    {
+      "id": 243,
+      "channel_id": "channel_1",
+      "slot": 2,
+      "run_date": "2026-11-30",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-11-30T04:26:25.965994+00:00"
+    },
     {
       "id": 242,
       "channel_id": "channel_1",
@@ -5710,17 +5720,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-11-24T03:14:16.411050+00:00"
-    },
-    {
-      "id": 223,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-11-23",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-11-23T10:12:56.864689+00:00"
     }
   ],
-  "last_updated": "2026-11-30T03:35:42.502901+00:00"
+  "last_updated": "2026-11-30T04:26:30.096696+00:00"
 }
