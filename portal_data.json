@@ -2438,6 +2438,16 @@
       ],
       "runs": [
         {
+          "id": 216,
+          "channel_id": "channel_3",
+          "slot": 1,
+          "run_date": "2026-12-03",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-03T18:48:14.010743+00:00"
+        },
+        {
           "id": 215,
           "channel_id": "channel_3",
           "slot": 3,
@@ -2626,16 +2636,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-11-26T09:29:48.718286+00:00"
-        },
-        {
-          "id": 196,
-          "channel_id": "channel_3",
-          "slot": 2,
-          "run_date": "2026-11-26",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-11-26T04:10:22.103713+00:00"
         }
       ]
     },
@@ -5750,5 +5750,5 @@
       "created_at": "2026-11-26T10:22:23.233671+00:00"
     }
   ],
-  "last_updated": "2026-12-03T18:42:29.075565+00:00"
+  "last_updated": "2026-12-03T18:48:18.529060+00:00"
 }
