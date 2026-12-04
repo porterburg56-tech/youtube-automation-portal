@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 467,
-    "total_views": 141619,
+    "total_views": 141628,
     "total_likes": 17,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -347,18 +347,18 @@
     {
       "date": "2026-12-02",
       "ch1_views": 0,
-      "ch2_views": 342,
+      "ch2_views": 344,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 342
+      "total_views": 344
     },
     {
       "date": "2026-12-03",
       "ch1_views": 0,
-      "ch2_views": 342,
+      "ch2_views": 344,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 342
+      "total_views": 344
     }
   ],
   "channels": {
@@ -378,7 +378,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1005,
+      "total_views": 1009,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -1266,15 +1266,15 @@
         },
         {
           "date": "2026-12-02",
-          "views": 4,
+          "views": 6,
           "uploads": 1,
-          "cumulative_views": 342
+          "cumulative_views": 344
         },
         {
           "date": "2026-12-03",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 342
+          "cumulative_views": 344
         }
       ],
       "videos": [
@@ -1299,7 +1299,7 @@
           "youtube_id": "zkMeg1rszwY",
           "title": "Creamy White Chocolate Wafer Roll Dessert \u2728",
           "tiktok_views": 144,
-          "youtube_views": 4,
+          "youtube_views": 6,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/zkMeg1rszwY/hqdefault.jpg",
@@ -1701,6 +1701,36 @@
       ],
       "runs": [
         {
+          "id": 304,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-04",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-04T01:43:49.109208+00:00"
+        },
+        {
+          "id": 303,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-04",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-04T01:43:25.376841+00:00"
+        },
+        {
+          "id": 302,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-04",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-04T01:42:59.812682+00:00"
+        },
+        {
           "id": 301,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1869,36 +1899,6 @@
           "video_id": "NFpwxKBve6s",
           "error_message": null,
           "created_at": "2026-11-29T22:36:28.644619+00:00"
-        },
-        {
-          "id": 284,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-29",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-29T08:17:39.580596+00:00"
-        },
-        {
-          "id": 283,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-29",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-29T08:17:17.449825+00:00"
-        },
-        {
-          "id": 282,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-11-29",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-11-29T08:16:54.588112+00:00"
         }
       ]
     },
@@ -1918,7 +1918,7 @@
       "category": "Nail Art & ASMR Transformations",
       "subscribers": 76,
       "total_uploads": 104,
-      "total_views": 136695,
+      "total_views": 136700,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -3253,7 +3253,7 @@
       "youtube_id": "zkMeg1rszwY",
       "title": "Creamy White Chocolate Wafer Roll Dessert \u2728",
       "tiktok_views": 144,
-      "youtube_views": 4,
+      "youtube_views": 6,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/zkMeg1rszwY/hqdefault.jpg",
@@ -4789,7 +4789,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1005,
+    "total_views": 1009,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5518,7 +5518,7 @@
   },
   "kpis": {
     "total_uploads": 467,
-    "total_views": 141619,
+    "total_views": 141628,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5750,5 +5750,5 @@
       "created_at": "2026-11-27T00:58:58.726028+00:00"
     }
   ],
-  "last_updated": "2026-12-03T22:14:30.179771+00:00"
+  "last_updated": "2026-12-04T01:43:53.344777+00:00"
 }
