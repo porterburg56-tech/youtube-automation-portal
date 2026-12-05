@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 468,
-    "total_views": 141641,
+    "total_views": 141647,
     "total_likes": 17,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -1129,7 +1129,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
       "total_uploads": 185,
-      "total_views": 2360,
+      "total_views": 2366,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -2452,6 +2452,16 @@
       ],
       "runs": [
         {
+          "id": 222,
+          "channel_id": "channel_3",
+          "slot": 3,
+          "run_date": "2026-12-05",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-05T08:59:41.076571+00:00"
+        },
+        {
           "id": 221,
           "channel_id": "channel_3",
           "slot": 2,
@@ -2640,16 +2650,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-11-28T08:53:48.739879+00:00"
-        },
-        {
-          "id": 202,
-          "channel_id": "channel_3",
-          "slot": 2,
-          "run_date": "2026-11-28",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-11-28T03:55:20.694229+00:00"
         }
       ]
     },
@@ -5532,7 +5532,7 @@
   },
   "kpis": {
     "total_uploads": 468,
-    "total_views": 141641,
+    "total_views": 141647,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5764,5 +5764,5 @@
       "created_at": "2026-11-28T04:53:20.389398+00:00"
     }
   ],
-  "last_updated": "2026-12-05T08:46:23.549910+00:00"
+  "last_updated": "2026-12-05T08:59:45.502181+00:00"
 }
