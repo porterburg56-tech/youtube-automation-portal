@@ -154,35 +154,35 @@
     },
     {
       "date": "2026-11-01",
-      "ch1_views": 202,
+      "ch1_views": 203,
       "ch2_views": 0,
       "ch3_views": 185,
       "ch4_views": 0,
-      "total_views": 387
+      "total_views": 388
     },
     {
       "date": "2026-11-02",
-      "ch1_views": 205,
+      "ch1_views": 206,
       "ch2_views": 0,
       "ch3_views": 218,
       "ch4_views": 0,
-      "total_views": 423
+      "total_views": 424
     },
     {
       "date": "2026-11-03",
-      "ch1_views": 222,
+      "ch1_views": 223,
       "ch2_views": 0,
       "ch3_views": 226,
       "ch4_views": 0,
-      "total_views": 448
+      "total_views": 449
     },
     {
       "date": "2026-11-04",
-      "ch1_views": 228,
+      "ch1_views": 229,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 228
+      "total_views": 229
     },
     {
       "date": "2026-11-09",
@@ -194,11 +194,11 @@
     },
     {
       "date": "2026-11-10",
-      "ch1_views": 251,
+      "ch1_views": 252,
       "ch2_views": 94,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 345
+      "total_views": 346
     },
     {
       "date": "2026-11-11",
@@ -242,11 +242,11 @@
     },
     {
       "date": "2026-11-16",
-      "ch1_views": 254,
+      "ch1_views": 255,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 254
+      "total_views": 255
     },
     {
       "date": "2026-11-17",
@@ -453,39 +453,39 @@
         },
         {
           "date": "2026-11-01",
-          "views": 144,
+          "views": 145,
           "uploads": 3,
-          "cumulative_views": 202
+          "cumulative_views": 203
         },
         {
           "date": "2026-11-02",
           "views": 3,
           "uploads": 3,
-          "cumulative_views": 205
+          "cumulative_views": 206
         },
         {
           "date": "2026-11-03",
           "views": 17,
           "uploads": 3,
-          "cumulative_views": 222
+          "cumulative_views": 223
         },
         {
           "date": "2026-11-04",
           "views": 6,
           "uploads": 2,
-          "cumulative_views": 228
+          "cumulative_views": 229
         },
         {
           "date": "2026-11-10",
           "views": 23,
           "uploads": 1,
-          "cumulative_views": 251
+          "cumulative_views": 252
         },
         {
           "date": "2026-11-16",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 254
+          "cumulative_views": 255
         }
       ],
       "videos": [
@@ -650,7 +650,7 @@
           "youtube_id": "TzwyYFLz8_U",
           "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
           "tiktok_views": 4477,
-          "youtube_views": 123,
+          "youtube_views": 124,
           "youtube_likes": 1,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -1715,6 +1715,16 @@
       ],
       "runs": [
         {
+          "id": 312,
+          "channel_id": "channel_2",
+          "slot": 2,
+          "run_date": "2026-12-06",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-06T03:02:07.103995+00:00"
+        },
+        {
           "id": 311,
           "channel_id": "channel_2",
           "slot": 1,
@@ -1903,16 +1913,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-01T16:59:45.284086+00:00"
-        },
-        {
-          "id": 292,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-01",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-01T16:59:24.026602+00:00"
         }
       ]
     },
@@ -3897,7 +3897,7 @@
       "youtube_id": "TzwyYFLz8_U",
       "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
       "tiktok_views": 4477,
-      "youtube_views": 123,
+      "youtube_views": 124,
       "youtube_likes": 1,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -4870,39 +4870,39 @@
       },
       {
         "date": "2026-11-01",
-        "views": 144,
+        "views": 145,
         "uploads": 3,
-        "cumulative_views": 202
+        "cumulative_views": 203
       },
       {
         "date": "2026-11-02",
         "views": 3,
         "uploads": 3,
-        "cumulative_views": 205
+        "cumulative_views": 206
       },
       {
         "date": "2026-11-03",
         "views": 17,
         "uploads": 3,
-        "cumulative_views": 222
+        "cumulative_views": 223
       },
       {
         "date": "2026-11-04",
         "views": 6,
         "uploads": 2,
-        "cumulative_views": 228
+        "cumulative_views": 229
       },
       {
         "date": "2026-11-10",
         "views": 23,
         "uploads": 1,
-        "cumulative_views": 251
+        "cumulative_views": 252
       },
       {
         "date": "2026-11-16",
         "views": 3,
         "uploads": 1,
-        "cumulative_views": 254
+        "cumulative_views": 255
       }
     ],
     "videos": [
@@ -5067,7 +5067,7 @@
         "youtube_id": "TzwyYFLz8_U",
         "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
         "tiktok_views": 4477,
-        "youtube_views": 123,
+        "youtube_views": 124,
         "youtube_likes": 1,
         "youtube_comments": 0,
         "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -5764,5 +5764,5 @@
       "created_at": "2026-11-28T22:44:16.318808+00:00"
     }
   ],
-  "last_updated": "2026-12-05T23:24:48.158620+00:00"
+  "last_updated": "2026-12-06T03:02:12.384085+00:00"
 }
