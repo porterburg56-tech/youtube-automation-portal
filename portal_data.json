@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 470,
-    "total_views": 141693,
+    "total_views": 141678,
     "total_likes": 17,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -371,10 +371,10 @@
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 343,
+      "ch2_views": 345,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 343
+      "total_views": 345
     }
   ],
   "channels": {
@@ -1137,7 +1137,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
       "total_uploads": 187,
-      "total_views": 2397,
+      "total_views": 2382,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1300,9 +1300,9 @@
         },
         {
           "date": "2026-12-06",
-          "views": 0,
+          "views": 2,
           "uploads": 1,
-          "cumulative_views": 343
+          "cumulative_views": 345
         }
       ],
       "videos": [
@@ -1313,7 +1313,7 @@
           "youtube_id": "PLLt0dIxu_8",
           "title": "Chocolate Banana Wafer Cream Dessert \u2728",
           "tiktok_views": 13300,
-          "youtube_views": 0,
+          "youtube_views": 2,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -3057,6 +3057,16 @@
       ],
       "runs": [
         {
+          "id": 221,
+          "channel_id": "channel_4",
+          "slot": 3,
+          "run_date": "2026-12-07",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-07T10:01:18.598591+00:00"
+        },
+        {
           "id": 220,
           "channel_id": "channel_4",
           "slot": 2,
@@ -3245,16 +3255,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-11-30T10:01:59.211142+00:00"
-        },
-        {
-          "id": 201,
-          "channel_id": "channel_4",
-          "slot": 2,
-          "run_date": "2026-11-30",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-11-30T03:35:38.607881+00:00"
         }
       ]
     }
@@ -3267,7 +3267,7 @@
       "youtube_id": "PLLt0dIxu_8",
       "title": "Chocolate Banana Wafer Cream Dessert \u2728",
       "tiktok_views": 13300,
-      "youtube_views": 0,
+      "youtube_views": 2,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -5546,7 +5546,7 @@
   },
   "kpis": {
     "total_uploads": 470,
-    "total_views": 141693,
+    "total_views": 141678,
     "total_likes": 17,
     "videos_per_day": 12
   },
@@ -5778,5 +5778,5 @@
       "created_at": "2026-11-30T04:26:25.965994+00:00"
     }
   ],
-  "last_updated": "2026-12-07T09:46:55.147860+00:00"
+  "last_updated": "2026-12-07T10:01:23.778947+00:00"
 }
