@@ -387,10 +387,10 @@
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 327,
+      "ch2_views": 328,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 327
+      "total_views": 328
     }
   ],
   "channels": {
@@ -1328,9 +1328,9 @@
         },
         {
           "date": "2026-12-10",
-          "views": 2,
+          "views": 3,
           "uploads": 1,
-          "cumulative_views": 327
+          "cumulative_views": 328
         }
       ],
       "videos": [
@@ -1341,7 +1341,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 2,
+          "youtube_views": 3,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -3085,6 +3085,16 @@
       ],
       "runs": [
         {
+          "id": 230,
+          "channel_id": "channel_4",
+          "slot": 3,
+          "run_date": "2026-12-10",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-10T15:31:16.744011+00:00"
+        },
+        {
           "id": 229,
           "channel_id": "channel_4",
           "slot": 2,
@@ -3273,16 +3283,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-12-04T02:08:23.970790+00:00"
-        },
-        {
-          "id": 210,
-          "channel_id": "channel_4",
-          "slot": 2,
-          "run_date": "2026-12-03",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-12-03T21:38:20.898734+00:00"
         }
       ]
     }
@@ -3295,7 +3295,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 2,
+      "youtube_views": 3,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -5806,5 +5806,5 @@
       "created_at": "2026-12-03T22:14:25.140833+00:00"
     }
   ],
-  "last_updated": "2026-12-10T15:21:02.985675+00:00"
+  "last_updated": "2026-12-10T15:31:21.673278+00:00"
 }
