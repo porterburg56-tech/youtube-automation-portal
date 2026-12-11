@@ -387,18 +387,18 @@
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 332,
+      "ch2_views": 331,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 332
+      "total_views": 331
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 332,
+      "ch2_views": 331,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 332
+      "total_views": 331
     }
   ],
   "channels": {
@@ -1336,15 +1336,15 @@
         },
         {
           "date": "2026-12-10",
-          "views": 7,
+          "views": 6,
           "uploads": 1,
-          "cumulative_views": 332
+          "cumulative_views": 331
         },
         {
           "date": "2026-12-11",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 332
+          "cumulative_views": 331
         }
       ],
       "videos": [
@@ -1369,7 +1369,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 7,
+          "youtube_views": 6,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -2508,6 +2508,16 @@
       ],
       "runs": [
         {
+          "id": 238,
+          "channel_id": "channel_3",
+          "slot": 1,
+          "run_date": "2026-12-11",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-11T08:32:02.095366+00:00"
+        },
+        {
           "id": 237,
           "channel_id": "channel_3",
           "slot": 3,
@@ -2696,16 +2706,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-12-04T11:04:04.220630+00:00"
-        },
-        {
-          "id": 218,
-          "channel_id": "channel_3",
-          "slot": 3,
-          "run_date": "2026-12-04",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-12-04T01:59:04.374222+00:00"
         }
       ]
     },
@@ -3323,7 +3323,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 7,
+      "youtube_views": 6,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -5820,5 +5820,5 @@
       "created_at": "2026-12-04T11:38:38.838114+00:00"
     }
   ],
-  "last_updated": "2026-12-11T08:25:27.450096+00:00"
+  "last_updated": "2026-12-11T08:32:06.140274+00:00"
 }
