@@ -1,7 +1,7 @@
 {
   "cumulative": {
-    "total_uploads": 473,
-    "total_views": 141757,
+    "total_uploads": 474,
+    "total_views": 141783,
     "total_likes": 16,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -259,85 +259,77 @@
     {
       "date": "2026-11-20",
       "ch1_views": 0,
-      "ch2_views": 168,
+      "ch2_views": 169,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 168
+      "total_views": 169
     },
     {
       "date": "2026-11-21",
       "ch1_views": 0,
-      "ch2_views": 178,
+      "ch2_views": 180,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 178
+      "total_views": 180
     },
     {
       "date": "2026-11-22",
       "ch1_views": 0,
-      "ch2_views": 188,
+      "ch2_views": 190,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 188
+      "total_views": 190
     },
     {
       "date": "2026-11-24",
       "ch1_views": 0,
-      "ch2_views": 197,
+      "ch2_views": 199,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 197
+      "total_views": 199
     },
     {
       "date": "2026-11-25",
       "ch1_views": 0,
-      "ch2_views": 204,
+      "ch2_views": 206,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 204
+      "total_views": 206
     },
     {
       "date": "2026-11-26",
       "ch1_views": 0,
-      "ch2_views": 220,
+      "ch2_views": 222,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 220
+      "total_views": 222
     },
     {
       "date": "2026-11-28",
       "ch1_views": 0,
-      "ch2_views": 239,
+      "ch2_views": 241,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 239
+      "total_views": 241
     },
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 277,
+      "ch2_views": 279,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 277
+      "total_views": 279
     },
     {
       "date": "2026-12-01",
       "ch1_views": 0,
-      "ch2_views": 289,
+      "ch2_views": 291,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 289
+      "total_views": 291
     },
     {
       "date": "2026-12-02",
-      "ch1_views": 0,
-      "ch2_views": 295,
-      "ch3_views": 0,
-      "ch4_views": 0,
-      "total_views": 295
-    },
-    {
-      "date": "2026-12-03",
       "ch1_views": 0,
       "ch2_views": 297,
       "ch3_views": 0,
@@ -345,52 +337,60 @@
       "total_views": 297
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "ch1_views": 0,
-      "ch2_views": 300,
+      "ch2_views": 299,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 300
+      "total_views": 299
+    },
+    {
+      "date": "2026-12-04",
+      "ch1_views": 0,
+      "ch2_views": 302,
+      "ch3_views": 0,
+      "ch4_views": 0,
+      "total_views": 302
     },
     {
       "date": "2026-12-05",
       "ch1_views": 0,
-      "ch2_views": 303,
+      "ch2_views": 305,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 303
+      "total_views": 305
     },
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 309,
+      "ch2_views": 312,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 309
+      "total_views": 312
     },
     {
       "date": "2026-12-08",
       "ch1_views": 0,
-      "ch2_views": 319,
+      "ch2_views": 322,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 319
+      "total_views": 322
     },
     {
       "date": "2026-12-09",
       "ch1_views": 0,
-      "ch2_views": 325,
+      "ch2_views": 330,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 325
+      "total_views": 330
     },
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 327,
+      "ch2_views": 337,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 327
+      "total_views": 337
     }
   ],
   "channels": {
@@ -410,7 +410,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1027,
+      "total_views": 1028,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -1152,8 +1152,8 @@
       "avatar_letter": "T",
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
-      "total_uploads": 190,
-      "total_views": 2455,
+      "total_uploads": 191,
+      "total_views": 2480,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1232,105 +1232,105 @@
         },
         {
           "date": "2026-11-20",
-          "views": 15,
+          "views": 16,
           "uploads": 1,
-          "cumulative_views": 168
+          "cumulative_views": 169
         },
         {
           "date": "2026-11-21",
-          "views": 10,
+          "views": 11,
           "uploads": 1,
-          "cumulative_views": 178
+          "cumulative_views": 180
         },
         {
           "date": "2026-11-22",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 188
+          "cumulative_views": 190
         },
         {
           "date": "2026-11-24",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 197
+          "cumulative_views": 199
         },
         {
           "date": "2026-11-25",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 204
+          "cumulative_views": 206
         },
         {
           "date": "2026-11-26",
           "views": 16,
           "uploads": 1,
-          "cumulative_views": 220
+          "cumulative_views": 222
         },
         {
           "date": "2026-11-28",
           "views": 19,
           "uploads": 2,
-          "cumulative_views": 239
+          "cumulative_views": 241
         },
         {
           "date": "2026-11-29",
           "views": 38,
           "uploads": 1,
-          "cumulative_views": 277
+          "cumulative_views": 279
         },
         {
           "date": "2026-12-01",
           "views": 12,
           "uploads": 1,
-          "cumulative_views": 289
+          "cumulative_views": 291
         },
         {
           "date": "2026-12-02",
           "views": 6,
           "uploads": 1,
-          "cumulative_views": 295
+          "cumulative_views": 297
         },
         {
           "date": "2026-12-03",
           "views": 2,
           "uploads": 1,
-          "cumulative_views": 297
+          "cumulative_views": 299
         },
         {
           "date": "2026-12-04",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 300
+          "cumulative_views": 302
         },
         {
           "date": "2026-12-05",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 303
+          "cumulative_views": 305
         },
         {
           "date": "2026-12-06",
-          "views": 6,
+          "views": 7,
           "uploads": 1,
-          "cumulative_views": 309
+          "cumulative_views": 312
         },
         {
           "date": "2026-12-08",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 319
+          "cumulative_views": 322
         },
         {
           "date": "2026-12-09",
-          "views": 6,
+          "views": 8,
           "uploads": 1,
-          "cumulative_views": 325
+          "cumulative_views": 330
         },
         {
           "date": "2026-12-10",
-          "views": 2,
+          "views": 7,
           "uploads": 1,
-          "cumulative_views": 327
+          "cumulative_views": 337
         }
       ],
       "videos": [
@@ -1341,7 +1341,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 2,
+          "youtube_views": 7,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -1355,7 +1355,7 @@
           "youtube_id": "og-5AJBGofg",
           "title": "Easy Caramel Banana Custard \ud83c\udf4c",
           "tiktok_views": 6536,
-          "youtube_views": 6,
+          "youtube_views": 8,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/og-5AJBGofg/hqdefault.jpg",
@@ -1383,7 +1383,7 @@
           "youtube_id": "PLLt0dIxu_8",
           "title": "Chocolate Banana Wafer Cream Dessert \u2728",
           "tiktok_views": 13300,
-          "youtube_views": 6,
+          "youtube_views": 7,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -1565,7 +1565,7 @@
           "youtube_id": "jv91KdcmRHw",
           "title": "Cheesy Sausage Puff Pastry Pie \u2728",
           "tiktok_views": 36600,
-          "youtube_views": 10,
+          "youtube_views": 11,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/jv91KdcmRHw/hqdefault.jpg",
@@ -1579,7 +1579,7 @@
           "youtube_id": "kV7zeI3YhSU",
           "title": "The Most Flavorful Saucy Egg Recipe \u2728",
           "tiktok_views": 1522,
-          "youtube_views": 15,
+          "youtube_views": 16,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/kV7zeI3YhSU/hqdefault.jpg",
@@ -1756,6 +1756,16 @@
         }
       ],
       "runs": [
+        {
+          "id": 336,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-11",
+          "status": "success",
+          "video_id": "hXU_EVoAYFg",
+          "error_message": null,
+          "created_at": "2026-12-11T08:05:04.960728+00:00"
+        },
         {
           "id": 335,
           "channel_id": "channel_2",
@@ -1945,16 +1955,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-07T03:04:30.353823+00:00"
-        },
-        {
-          "id": 316,
-          "channel_id": "channel_2",
-          "slot": 1,
-          "run_date": "2026-12-06",
-          "status": "success",
-          "video_id": "PLLt0dIxu_8",
-          "error_message": null,
-          "created_at": "2026-12-06T22:44:50.084292+00:00"
         }
       ]
     },
@@ -3295,7 +3295,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 2,
+      "youtube_views": 7,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -3309,7 +3309,7 @@
       "youtube_id": "og-5AJBGofg",
       "title": "Easy Caramel Banana Custard \ud83c\udf4c",
       "tiktok_views": 6536,
-      "youtube_views": 6,
+      "youtube_views": 8,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/og-5AJBGofg/hqdefault.jpg",
@@ -3337,7 +3337,7 @@
       "youtube_id": "PLLt0dIxu_8",
       "title": "Chocolate Banana Wafer Cream Dessert \u2728",
       "tiktok_views": 13300,
-      "youtube_views": 6,
+      "youtube_views": 7,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -3519,7 +3519,7 @@
       "youtube_id": "jv91KdcmRHw",
       "title": "Cheesy Sausage Puff Pastry Pie \u2728",
       "tiktok_views": 36600,
-      "youtube_views": 10,
+      "youtube_views": 11,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/jv91KdcmRHw/hqdefault.jpg",
@@ -3533,7 +3533,7 @@
       "youtube_id": "kV7zeI3YhSU",
       "title": "The Most Flavorful Saucy Egg Recipe \u2728",
       "tiktok_views": 1522,
-      "youtube_views": 15,
+      "youtube_views": 16,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/kV7zeI3YhSU/hqdefault.jpg",
@@ -4845,7 +4845,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1027,
+    "total_views": 1028,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5573,8 +5573,8 @@
     ]
   },
   "kpis": {
-    "total_uploads": 473,
-    "total_views": 141757,
+    "total_uploads": 474,
+    "total_views": 141783,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5806,5 +5806,5 @@
       "created_at": "2026-12-04T02:48:32.434600+00:00"
     }
   ],
-  "last_updated": "2026-12-10T16:18:22.190467+00:00"
+  "last_updated": "2026-12-11T08:05:10.408538+00:00"
 }
