@@ -395,10 +395,10 @@
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 347,
+      "ch2_views": 350,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 347
+      "total_views": 350
     }
   ],
   "channels": {
@@ -1342,9 +1342,9 @@
         },
         {
           "date": "2026-12-11",
-          "views": 7,
+          "views": 10,
           "uploads": 1,
-          "cumulative_views": 347
+          "cumulative_views": 350
         }
       ],
       "videos": [
@@ -1355,7 +1355,7 @@
           "youtube_id": "hXU_EVoAYFg",
           "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
           "tiktok_views": 5825,
-          "youtube_views": 7,
+          "youtube_views": 10,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -1771,6 +1771,36 @@
       ],
       "runs": [
         {
+          "id": 345,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-12",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-12T15:20:57.968547+00:00"
+        },
+        {
+          "id": 344,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-12",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-12T15:20:34.629805+00:00"
+        },
+        {
+          "id": 343,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-12",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-12T15:20:11.943425+00:00"
+        },
+        {
           "id": 342,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1939,36 +1969,6 @@
           "video_id": "og-5AJBGofg",
           "error_message": null,
           "created_at": "2026-12-09T01:44:58.957635+00:00"
-        },
-        {
-          "id": 325,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-08",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-08T11:38:31.534262+00:00"
-        },
-        {
-          "id": 324,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-08",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-08T11:38:09.254613+00:00"
-        },
-        {
-          "id": 323,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-08",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-08T11:37:48.054976+00:00"
         }
       ]
     },
@@ -3309,7 +3309,7 @@
       "youtube_id": "hXU_EVoAYFg",
       "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
       "tiktok_views": 5825,
-      "youtube_views": 7,
+      "youtube_views": 10,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -5820,5 +5820,5 @@
       "created_at": "2026-12-05T23:00:11.700665+00:00"
     }
   ],
-  "last_updated": "2026-12-12T12:25:28.820088+00:00"
+  "last_updated": "2026-12-12T15:21:02.676198+00:00"
 }
