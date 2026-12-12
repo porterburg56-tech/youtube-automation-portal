@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 474,
-    "total_views": 141790,
+    "total_views": 141798,
     "total_likes": 16,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -387,18 +387,18 @@
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 337,
+      "ch2_views": 339,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 337
+      "total_views": 339
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 337,
+      "ch2_views": 346,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 337
+      "total_views": 346
     }
   ],
   "channels": {
@@ -1161,7 +1161,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
       "total_uploads": 191,
-      "total_views": 2486,
+      "total_views": 2494,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1336,15 +1336,15 @@
         },
         {
           "date": "2026-12-10",
-          "views": 8,
+          "views": 10,
           "uploads": 1,
-          "cumulative_views": 337
+          "cumulative_views": 339
         },
         {
           "date": "2026-12-11",
-          "views": 0,
+          "views": 7,
           "uploads": 1,
-          "cumulative_views": 337
+          "cumulative_views": 346
         }
       ],
       "videos": [
@@ -1355,7 +1355,7 @@
           "youtube_id": "hXU_EVoAYFg",
           "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
           "tiktok_views": 5825,
-          "youtube_views": 0,
+          "youtube_views": 7,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -1369,7 +1369,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 8,
+          "youtube_views": 10,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -1771,6 +1771,16 @@
       ],
       "runs": [
         {
+          "id": 341,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-12",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-12T07:58:42.790753+00:00"
+        },
+        {
           "id": 340,
           "channel_id": "channel_2",
           "slot": 3,
@@ -1959,16 +1969,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-08T07:28:00.288180+00:00"
-        },
-        {
-          "id": 321,
-          "channel_id": "channel_2",
-          "slot": 1,
-          "run_date": "2026-12-08",
-          "status": "success",
-          "video_id": "uX1Zc94pl_8",
-          "error_message": null,
-          "created_at": "2026-12-08T04:55:33.595101+00:00"
         }
       ]
     },
@@ -3309,7 +3309,7 @@
       "youtube_id": "hXU_EVoAYFg",
       "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
       "tiktok_views": 5825,
-      "youtube_views": 0,
+      "youtube_views": 7,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -3323,7 +3323,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 8,
+      "youtube_views": 10,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -5588,7 +5588,7 @@
   },
   "kpis": {
     "total_uploads": 474,
-    "total_views": 141790,
+    "total_views": 141798,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5820,5 +5820,5 @@
       "created_at": "2026-12-05T04:38:17.009432+00:00"
     }
   ],
-  "last_updated": "2026-12-11T17:33:19.177345+00:00"
+  "last_updated": "2026-12-12T07:58:47.219501+00:00"
 }
