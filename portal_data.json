@@ -331,82 +331,82 @@
     {
       "date": "2026-12-02",
       "ch1_views": 0,
-      "ch2_views": 282,
+      "ch2_views": 283,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 282
+      "total_views": 283
     },
     {
       "date": "2026-12-03",
       "ch1_views": 0,
-      "ch2_views": 284,
+      "ch2_views": 285,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 284
+      "total_views": 285
     },
     {
       "date": "2026-12-04",
       "ch1_views": 0,
-      "ch2_views": 287,
+      "ch2_views": 288,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 287
+      "total_views": 288
     },
     {
       "date": "2026-12-05",
       "ch1_views": 0,
-      "ch2_views": 290,
+      "ch2_views": 291,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 290
+      "total_views": 291
     },
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 298,
+      "ch2_views": 299,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 298
+      "total_views": 299
     },
     {
       "date": "2026-12-08",
       "ch1_views": 0,
-      "ch2_views": 308,
+      "ch2_views": 309,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 308
+      "total_views": 309
     },
     {
       "date": "2026-12-09",
       "ch1_views": 0,
-      "ch2_views": 316,
+      "ch2_views": 317,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 316
+      "total_views": 317
     },
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 326,
+      "ch2_views": 327,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 326
+      "total_views": 327
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 340,
+      "ch2_views": 341,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 340
+      "total_views": 341
     },
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 340,
+      "ch2_views": 341,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 340
+      "total_views": 341
     }
   ],
   "channels": {
@@ -1296,63 +1296,63 @@
         },
         {
           "date": "2026-12-02",
-          "views": 6,
+          "views": 7,
           "uploads": 1,
-          "cumulative_views": 282
+          "cumulative_views": 283
         },
         {
           "date": "2026-12-03",
           "views": 2,
           "uploads": 1,
-          "cumulative_views": 284
+          "cumulative_views": 285
         },
         {
           "date": "2026-12-04",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 287
+          "cumulative_views": 288
         },
         {
           "date": "2026-12-05",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 290
+          "cumulative_views": 291
         },
         {
           "date": "2026-12-06",
           "views": 8,
           "uploads": 1,
-          "cumulative_views": 298
+          "cumulative_views": 299
         },
         {
           "date": "2026-12-08",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 308
+          "cumulative_views": 309
         },
         {
           "date": "2026-12-09",
           "views": 8,
           "uploads": 1,
-          "cumulative_views": 316
+          "cumulative_views": 317
         },
         {
           "date": "2026-12-10",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 326
+          "cumulative_views": 327
         },
         {
           "date": "2026-12-11",
           "views": 14,
           "uploads": 1,
-          "cumulative_views": 340
+          "cumulative_views": 341
         },
         {
           "date": "2026-12-13",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 340
+          "cumulative_views": 341
         }
       ],
       "videos": [
@@ -1489,7 +1489,7 @@
           "youtube_id": "zkMeg1rszwY",
           "title": "Creamy White Chocolate Wafer Roll Dessert \u2728",
           "tiktok_views": 144,
-          "youtube_views": 6,
+          "youtube_views": 7,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/zkMeg1rszwY/hqdefault.jpg",
@@ -1779,6 +1779,36 @@
       ],
       "runs": [
         {
+          "id": 350,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-13",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-13T14:07:35.911805+00:00"
+        },
+        {
+          "id": 349,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-13",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-13T14:07:15.427050+00:00"
+        },
+        {
+          "id": 348,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-13",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-13T14:06:54.962759+00:00"
+        },
+        {
           "id": 347,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1947,36 +1977,6 @@
           "video_id": "FKxhkxzaIIo",
           "error_message": null,
           "created_at": "2026-12-10T06:10:28.303665+00:00"
-        },
-        {
-          "id": 330,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-09",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-09T12:19:49.470731+00:00"
-        },
-        {
-          "id": 329,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-09",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-09T12:19:26.590949+00:00"
-        },
-        {
-          "id": 328,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-09",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-09T12:19:03.872566+00:00"
         }
       ]
     },
@@ -3443,7 +3443,7 @@
       "youtube_id": "zkMeg1rszwY",
       "title": "Creamy White Chocolate Wafer Roll Dessert \u2728",
       "tiktok_views": 144,
-      "youtube_views": 6,
+      "youtube_views": 7,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/zkMeg1rszwY/hqdefault.jpg",
@@ -5828,5 +5828,5 @@
       "created_at": "2026-12-06T23:11:17.996031+00:00"
     }
   ],
-  "last_updated": "2026-12-13T10:10:53.711106+00:00"
+  "last_updated": "2026-12-13T14:07:40.660625+00:00"
 }
