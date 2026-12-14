@@ -387,34 +387,34 @@
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 324,
+      "ch2_views": 325,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 324
+      "total_views": 325
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 340,
+      "ch2_views": 342,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 340
+      "total_views": 342
     },
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 351,
+      "ch2_views": 353,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 351
+      "total_views": 353
     },
     {
       "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 351,
+      "ch2_views": 357,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 351
+      "total_views": 357
     }
   ],
   "channels": {
@@ -1346,27 +1346,27 @@
         },
         {
           "date": "2026-12-10",
-          "views": 11,
+          "views": 12,
           "uploads": 1,
-          "cumulative_views": 324
+          "cumulative_views": 325
         },
         {
           "date": "2026-12-11",
-          "views": 16,
+          "views": 17,
           "uploads": 1,
-          "cumulative_views": 340
+          "cumulative_views": 342
         },
         {
           "date": "2026-12-13",
           "views": 11,
           "uploads": 1,
-          "cumulative_views": 351
+          "cumulative_views": 353
         },
         {
           "date": "2026-12-14",
-          "views": 0,
+          "views": 4,
           "uploads": 1,
-          "cumulative_views": 351
+          "cumulative_views": 357
         }
       ],
       "videos": [
@@ -1377,7 +1377,7 @@
           "youtube_id": "oTFzjtRwSAU",
           "title": "Caramelized Nut Apple Puff Pastry \u2728",
           "tiktok_views": 19600,
-          "youtube_views": 0,
+          "youtube_views": 4,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/oTFzjtRwSAU/hqdefault.jpg",
@@ -1405,7 +1405,7 @@
           "youtube_id": "hXU_EVoAYFg",
           "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
           "tiktok_views": 5825,
-          "youtube_views": 16,
+          "youtube_views": 17,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -1419,7 +1419,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 11,
+          "youtube_views": 12,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -1793,6 +1793,36 @@
       ],
       "runs": [
         {
+          "id": 355,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-14",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-14T15:14:57.312005+00:00"
+        },
+        {
+          "id": 354,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-14",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-14T15:14:36.334047+00:00"
+        },
+        {
+          "id": 353,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-14",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-14T15:14:14.679284+00:00"
+        },
+        {
           "id": 352,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1961,36 +1991,6 @@
           "video_id": "hXU_EVoAYFg",
           "error_message": null,
           "created_at": "2026-12-11T08:05:04.960728+00:00"
-        },
-        {
-          "id": 335,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-10",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-10T15:01:47.369346+00:00"
-        },
-        {
-          "id": 334,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-10",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-10T15:01:23.840306+00:00"
-        },
-        {
-          "id": 333,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-10",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-10T15:00:59.754048+00:00"
         }
       ]
     },
@@ -3331,7 +3331,7 @@
       "youtube_id": "oTFzjtRwSAU",
       "title": "Caramelized Nut Apple Puff Pastry \u2728",
       "tiktok_views": 19600,
-      "youtube_views": 0,
+      "youtube_views": 4,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/oTFzjtRwSAU/hqdefault.jpg",
@@ -3359,7 +3359,7 @@
       "youtube_id": "hXU_EVoAYFg",
       "title": "Caramel Puff Pastry Apple Flowers \ud83c\udf4e",
       "tiktok_views": 5825,
-      "youtube_views": 16,
+      "youtube_views": 17,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/hXU_EVoAYFg/hqdefault.jpg",
@@ -3373,7 +3373,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 11,
+      "youtube_views": 12,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -5842,5 +5842,5 @@
       "created_at": "2026-12-08T05:36:13.213906+00:00"
     }
   ],
-  "last_updated": "2026-12-14T10:57:00.514989+00:00"
+  "last_updated": "2026-12-14T15:15:02.300642+00:00"
 }
