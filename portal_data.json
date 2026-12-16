@@ -419,10 +419,10 @@
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 365,
+      "ch2_views": 366,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 365
+      "total_views": 366
     }
   ],
   "channels": {
@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 289,
+          "channel_id": "channel_1",
+          "slot": 2,
+          "run_date": "2026-12-16",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-16T10:16:03.279638+00:00"
+        },
+        {
           "id": 288,
           "channel_id": "channel_1",
           "slot": 1,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-10T06:42:23.024635+00:00"
-        },
-        {
-          "id": 269,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-12-09",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-09T14:10:54.493243+00:00"
         }
       ]
     },
@@ -1378,9 +1378,9 @@
         },
         {
           "date": "2026-12-15",
-          "views": 1,
+          "views": 2,
           "uploads": 1,
-          "cumulative_views": 365
+          "cumulative_views": 366
         }
       ],
       "videos": [
@@ -1391,7 +1391,7 @@
           "youtube_id": "RsX8KlE8xXE",
           "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
           "tiktok_views": 803,
-          "youtube_views": 1,
+          "youtube_views": 2,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -3345,7 +3345,7 @@
       "youtube_id": "RsX8KlE8xXE",
       "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
       "tiktok_views": 803,
-      "youtube_views": 1,
+      "youtube_views": 2,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 289,
+        "channel_id": "channel_1",
+        "slot": 2,
+        "run_date": "2026-12-16",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-16T10:16:03.279638+00:00"
+      },
+      {
         "id": 288,
         "channel_id": "channel_1",
         "slot": 1,
@@ -5609,16 +5619,6 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-10T06:42:23.024635+00:00"
-      },
-      {
-        "id": 269,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-12-09",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-09T14:10:54.493243+00:00"
       }
     ]
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 289,
+      "channel_id": "channel_1",
+      "slot": 2,
+      "run_date": "2026-12-16",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-16T10:16:03.279638+00:00"
+    },
     {
       "id": 288,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-10T06:42:23.024635+00:00"
-    },
-    {
-      "id": 269,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-12-09",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-09T14:10:54.493243+00:00"
     }
   ],
-  "last_updated": "2026-12-16T09:54:45.487052+00:00"
+  "last_updated": "2026-12-16T10:16:07.390458+00:00"
 }
