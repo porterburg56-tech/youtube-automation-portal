@@ -363,66 +363,66 @@
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 293,
+      "ch2_views": 294,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 293
+      "total_views": 294
     },
     {
       "date": "2026-12-08",
       "ch1_views": 0,
-      "ch2_views": 303,
+      "ch2_views": 304,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 303
+      "total_views": 304
     },
     {
       "date": "2026-12-09",
       "ch1_views": 0,
-      "ch2_views": 312,
+      "ch2_views": 313,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 312
+      "total_views": 313
     },
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 324,
+      "ch2_views": 325,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 324
+      "total_views": 325
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 341,
+      "ch2_views": 342,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 341
+      "total_views": 342
     },
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 355,
+      "ch2_views": 356,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 355
+      "total_views": 356
     },
     {
       "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 364,
+      "ch2_views": 365,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 364
+      "total_views": 365
     },
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 366,
+      "ch2_views": 368,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 366
+      "total_views": 368
     }
   ],
   "channels": {
@@ -1336,51 +1336,51 @@
         },
         {
           "date": "2026-12-06",
-          "views": 9,
+          "views": 10,
           "uploads": 1,
-          "cumulative_views": 293
+          "cumulative_views": 294
         },
         {
           "date": "2026-12-08",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 303
+          "cumulative_views": 304
         },
         {
           "date": "2026-12-09",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 312
+          "cumulative_views": 313
         },
         {
           "date": "2026-12-10",
           "views": 12,
           "uploads": 1,
-          "cumulative_views": 324
+          "cumulative_views": 325
         },
         {
           "date": "2026-12-11",
           "views": 17,
           "uploads": 1,
-          "cumulative_views": 341
+          "cumulative_views": 342
         },
         {
           "date": "2026-12-13",
           "views": 14,
           "uploads": 1,
-          "cumulative_views": 355
+          "cumulative_views": 356
         },
         {
           "date": "2026-12-14",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 364
+          "cumulative_views": 365
         },
         {
           "date": "2026-12-15",
-          "views": 2,
+          "views": 3,
           "uploads": 1,
-          "cumulative_views": 366
+          "cumulative_views": 368
         }
       ],
       "videos": [
@@ -1391,7 +1391,7 @@
           "youtube_id": "RsX8KlE8xXE",
           "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
           "tiktok_views": 803,
-          "youtube_views": 2,
+          "youtube_views": 3,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -1489,7 +1489,7 @@
           "youtube_id": "PLLt0dIxu_8",
           "title": "Chocolate Banana Wafer Cream Dessert \u2728",
           "tiktok_views": 13300,
-          "youtube_views": 9,
+          "youtube_views": 10,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -1807,6 +1807,36 @@
       ],
       "runs": [
         {
+          "id": 363,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-16",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-16T12:04:21.858132+00:00"
+        },
+        {
+          "id": 362,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-16",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-16T12:04:00.817308+00:00"
+        },
+        {
+          "id": 361,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-16",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-16T12:03:40.046741+00:00"
+        },
+        {
           "id": 360,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1975,36 +2005,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-12T15:20:34.629805+00:00"
-        },
-        {
-          "id": 343,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-12",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-12T15:20:11.943425+00:00"
-        },
-        {
-          "id": 342,
-          "channel_id": "channel_2",
-          "slot": 2,
-          "run_date": "2026-12-12",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-12T11:44:41.709331+00:00"
-        },
-        {
-          "id": 341,
-          "channel_id": "channel_2",
-          "slot": 1,
-          "run_date": "2026-12-12",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-12T07:58:42.790753+00:00"
         }
       ]
     },
@@ -3345,7 +3345,7 @@
       "youtube_id": "RsX8KlE8xXE",
       "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
       "tiktok_views": 803,
-      "youtube_views": 2,
+      "youtube_views": 3,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -3443,7 +3443,7 @@
       "youtube_id": "PLLt0dIxu_8",
       "title": "Chocolate Banana Wafer Cream Dessert \u2728",
       "tiktok_views": 13300,
-      "youtube_views": 9,
+      "youtube_views": 10,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/PLLt0dIxu_8/hqdefault.jpg",
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-10T06:42:23.024635+00:00"
     }
   ],
-  "last_updated": "2026-12-16T10:16:07.390458+00:00"
+  "last_updated": "2026-12-16T12:04:26.032773+00:00"
 }
