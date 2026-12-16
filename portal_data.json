@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 477,
-    "total_views": 141863,
+    "total_views": 141869,
     "total_likes": 16,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -315,29 +315,21 @@
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 255,
+      "ch2_views": 257,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 255
+      "total_views": 257
     },
     {
       "date": "2026-12-01",
       "ch1_views": 0,
-      "ch2_views": 267,
+      "ch2_views": 269,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 267
+      "total_views": 269
     },
     {
       "date": "2026-12-02",
-      "ch1_views": 0,
-      "ch2_views": 274,
-      "ch3_views": 0,
-      "ch4_views": 0,
-      "total_views": 274
-    },
-    {
-      "date": "2026-12-03",
       "ch1_views": 0,
       "ch2_views": 276,
       "ch3_views": 0,
@@ -345,84 +337,92 @@
       "total_views": 276
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "ch1_views": 0,
-      "ch2_views": 279,
+      "ch2_views": 278,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 279
+      "total_views": 278
+    },
+    {
+      "date": "2026-12-04",
+      "ch1_views": 0,
+      "ch2_views": 281,
+      "ch3_views": 0,
+      "ch4_views": 0,
+      "total_views": 281
     },
     {
       "date": "2026-12-05",
       "ch1_views": 0,
-      "ch2_views": 282,
+      "ch2_views": 284,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 282
+      "total_views": 284
     },
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 291,
+      "ch2_views": 293,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 291
+      "total_views": 293
     },
     {
       "date": "2026-12-08",
       "ch1_views": 0,
-      "ch2_views": 301,
+      "ch2_views": 303,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 301
+      "total_views": 303
     },
     {
       "date": "2026-12-09",
       "ch1_views": 0,
-      "ch2_views": 310,
+      "ch2_views": 312,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 310
+      "total_views": 312
     },
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 322,
+      "ch2_views": 324,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 322
+      "total_views": 324
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 339,
+      "ch2_views": 341,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 339
+      "total_views": 341
     },
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 352,
+      "ch2_views": 355,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 352
+      "total_views": 355
     },
     {
       "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 361,
+      "ch2_views": 364,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 361
+      "total_views": 364
     },
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 361,
+      "ch2_views": 365,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 361
+      "total_views": 365
     }
   ],
   "channels": {
@@ -1185,7 +1185,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
       "total_uploads": 194,
-      "total_views": 2550,
+      "total_views": 2556,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1300,87 +1300,87 @@
         },
         {
           "date": "2026-11-29",
-          "views": 39,
+          "views": 41,
           "uploads": 1,
-          "cumulative_views": 255
+          "cumulative_views": 257
         },
         {
           "date": "2026-12-01",
           "views": 12,
           "uploads": 1,
-          "cumulative_views": 267
+          "cumulative_views": 269
         },
         {
           "date": "2026-12-02",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 274
+          "cumulative_views": 276
         },
         {
           "date": "2026-12-03",
           "views": 2,
           "uploads": 1,
-          "cumulative_views": 276
+          "cumulative_views": 278
         },
         {
           "date": "2026-12-04",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 279
+          "cumulative_views": 281
         },
         {
           "date": "2026-12-05",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 282
+          "cumulative_views": 284
         },
         {
           "date": "2026-12-06",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 291
+          "cumulative_views": 293
         },
         {
           "date": "2026-12-08",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 301
+          "cumulative_views": 303
         },
         {
           "date": "2026-12-09",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 310
+          "cumulative_views": 312
         },
         {
           "date": "2026-12-10",
           "views": 12,
           "uploads": 1,
-          "cumulative_views": 322
+          "cumulative_views": 324
         },
         {
           "date": "2026-12-11",
           "views": 17,
           "uploads": 1,
-          "cumulative_views": 339
+          "cumulative_views": 341
         },
         {
           "date": "2026-12-13",
-          "views": 13,
+          "views": 14,
           "uploads": 1,
-          "cumulative_views": 352
+          "cumulative_views": 355
         },
         {
           "date": "2026-12-14",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 361
+          "cumulative_views": 364
         },
         {
           "date": "2026-12-15",
-          "views": 0,
+          "views": 1,
           "uploads": 1,
-          "cumulative_views": 361
+          "cumulative_views": 365
         }
       ],
       "videos": [
@@ -1391,7 +1391,7 @@
           "youtube_id": "RsX8KlE8xXE",
           "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
           "tiktok_views": 803,
-          "youtube_views": 0,
+          "youtube_views": 1,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -1419,7 +1419,7 @@
           "youtube_id": "aZXPHfI3OzE",
           "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
           "tiktok_views": 25600,
-          "youtube_views": 13,
+          "youtube_views": 14,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -1573,7 +1573,7 @@
           "youtube_id": "NFpwxKBve6s",
           "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
           "tiktok_views": 829,
-          "youtube_views": 39,
+          "youtube_views": 41,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -1807,6 +1807,16 @@
       ],
       "runs": [
         {
+          "id": 359,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-16",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-16T07:36:26.675203+00:00"
+        },
+        {
           "id": 358,
           "channel_id": "channel_2",
           "slot": 3,
@@ -1995,16 +2005,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-11T16:03:53.661192+00:00"
-        },
-        {
-          "id": 339,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-11",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-11T16:03:25.468469+00:00"
         }
       ]
     },
@@ -3345,7 +3345,7 @@
       "youtube_id": "RsX8KlE8xXE",
       "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
       "tiktok_views": 803,
-      "youtube_views": 0,
+      "youtube_views": 1,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -3373,7 +3373,7 @@
       "youtube_id": "aZXPHfI3OzE",
       "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
       "tiktok_views": 25600,
-      "youtube_views": 13,
+      "youtube_views": 14,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -3527,7 +3527,7 @@
       "youtube_id": "NFpwxKBve6s",
       "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
       "tiktok_views": 829,
-      "youtube_views": 39,
+      "youtube_views": 41,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -5624,7 +5624,7 @@
   },
   "kpis": {
     "total_uploads": 477,
-    "total_views": 141863,
+    "total_views": 141869,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-09T07:49:35.750021+00:00"
     }
   ],
-  "last_updated": "2026-12-15T21:07:26.703691+00:00"
+  "last_updated": "2026-12-16T07:36:32.097017+00:00"
 }
