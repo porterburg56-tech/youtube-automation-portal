@@ -1,7 +1,7 @@
 {
   "cumulative": {
-    "total_uploads": 478,
-    "total_views": 141893,
+    "total_uploads": 479,
+    "total_views": 141897,
     "total_likes": 16,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -379,50 +379,50 @@
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 318,
+      "ch2_views": 319,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 318
+      "total_views": 319
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 335,
+      "ch2_views": 336,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 335
+      "total_views": 336
     },
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 349,
+      "ch2_views": 350,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 349
+      "total_views": 350
     },
     {
       "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 358,
+      "ch2_views": 359,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 358
+      "total_views": 359
     },
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 362,
+      "ch2_views": 364,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 362
+      "total_views": 364
     },
     {
       "date": "2026-12-16",
       "ch1_views": 0,
-      "ch2_views": 363,
+      "ch2_views": 367,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 363
+      "total_views": 367
     }
   ],
   "channels": {
@@ -442,7 +442,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1031,
+      "total_views": 1032,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -1184,8 +1184,8 @@
       "avatar_letter": "T",
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
-      "total_uploads": 195,
-      "total_views": 2578,
+      "total_uploads": 196,
+      "total_views": 2581,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -1348,39 +1348,39 @@
         },
         {
           "date": "2026-12-10",
-          "views": 12,
+          "views": 13,
           "uploads": 1,
-          "cumulative_views": 318
+          "cumulative_views": 319
         },
         {
           "date": "2026-12-11",
           "views": 17,
           "uploads": 1,
-          "cumulative_views": 335
+          "cumulative_views": 336
         },
         {
           "date": "2026-12-13",
           "views": 14,
           "uploads": 1,
-          "cumulative_views": 349
+          "cumulative_views": 350
         },
         {
           "date": "2026-12-14",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 358
+          "cumulative_views": 359
         },
         {
           "date": "2026-12-15",
-          "views": 4,
+          "views": 5,
           "uploads": 1,
-          "cumulative_views": 362
+          "cumulative_views": 364
         },
         {
           "date": "2026-12-16",
-          "views": 1,
+          "views": 3,
           "uploads": 1,
-          "cumulative_views": 363
+          "cumulative_views": 367
         }
       ],
       "videos": [
@@ -1391,7 +1391,7 @@
           "youtube_id": "umrmA4ZPXPY",
           "title": "No-Bake Caramel Banana Roll \ud83c\udf4c",
           "tiktok_views": 4413,
-          "youtube_views": 1,
+          "youtube_views": 3,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/umrmA4ZPXPY/hqdefault.jpg",
@@ -1405,7 +1405,7 @@
           "youtube_id": "RsX8KlE8xXE",
           "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
           "tiktok_views": 803,
-          "youtube_views": 4,
+          "youtube_views": 5,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -1461,7 +1461,7 @@
           "youtube_id": "FKxhkxzaIIo",
           "title": "Creamy Garlic Parmesan Salmon \u2728",
           "tiktok_views": 96100,
-          "youtube_views": 12,
+          "youtube_views": 13,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -1807,6 +1807,16 @@
       ],
       "runs": [
         {
+          "id": 369,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-17",
+          "status": "success",
+          "video_id": "Xx2xe4xRkg8",
+          "error_message": null,
+          "created_at": "2026-12-17T20:30:13.938010+00:00"
+        },
+        {
           "id": 368,
           "channel_id": "channel_2",
           "slot": 3,
@@ -1995,16 +2005,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-13T14:07:35.911805+00:00"
-        },
-        {
-          "id": 349,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-13",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-13T14:07:15.427050+00:00"
         }
       ]
     },
@@ -3345,7 +3345,7 @@
       "youtube_id": "umrmA4ZPXPY",
       "title": "No-Bake Caramel Banana Roll \ud83c\udf4c",
       "tiktok_views": 4413,
-      "youtube_views": 1,
+      "youtube_views": 3,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/umrmA4ZPXPY/hqdefault.jpg",
@@ -3359,7 +3359,7 @@
       "youtube_id": "RsX8KlE8xXE",
       "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
       "tiktok_views": 803,
-      "youtube_views": 4,
+      "youtube_views": 5,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -3415,7 +3415,7 @@
       "youtube_id": "FKxhkxzaIIo",
       "title": "Creamy Garlic Parmesan Salmon \u2728",
       "tiktok_views": 96100,
-      "youtube_views": 12,
+      "youtube_views": 13,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/FKxhkxzaIIo/hqdefault.jpg",
@@ -4895,7 +4895,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1031,
+    "total_views": 1032,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5623,8 +5623,8 @@
     ]
   },
   "kpis": {
-    "total_uploads": 478,
-    "total_views": 141893,
+    "total_uploads": 479,
+    "total_views": 141897,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-11T12:13:38.868273+00:00"
     }
   ],
-  "last_updated": "2026-12-17T08:00:14.988516+00:00"
+  "last_updated": "2026-12-17T20:30:18.569835+00:00"
 }
