@@ -195,34 +195,34 @@
     {
       "date": "2026-11-12",
       "ch1_views": 0,
-      "ch2_views": 15,
+      "ch2_views": 14,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 15
+      "total_views": 14
     },
     {
       "date": "2026-11-13",
       "ch1_views": 0,
-      "ch2_views": 33,
+      "ch2_views": 32,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 33
+      "total_views": 32
     },
     {
       "date": "2026-11-14",
       "ch1_views": 0,
-      "ch2_views": 58,
+      "ch2_views": 57,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 58
+      "total_views": 57
     },
     {
       "date": "2026-11-15",
       "ch1_views": 0,
-      "ch2_views": 99,
+      "ch2_views": 98,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 99
+      "total_views": 98
     },
     {
       "date": "2026-11-16",
@@ -235,74 +235,74 @@
     {
       "date": "2026-11-17",
       "ch1_views": 0,
-      "ch2_views": 105,
+      "ch2_views": 104,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 105
+      "total_views": 104
     },
     {
       "date": "2026-11-19",
       "ch1_views": 0,
-      "ch2_views": 111,
+      "ch2_views": 110,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 111
+      "total_views": 110
     },
     {
       "date": "2026-11-20",
       "ch1_views": 0,
-      "ch2_views": 127,
+      "ch2_views": 126,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 127
+      "total_views": 126
     },
     {
       "date": "2026-11-21",
       "ch1_views": 0,
-      "ch2_views": 141,
+      "ch2_views": 140,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 141
+      "total_views": 140
     },
     {
       "date": "2026-11-22",
       "ch1_views": 0,
-      "ch2_views": 151,
+      "ch2_views": 150,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 151
+      "total_views": 150
     },
     {
       "date": "2026-11-24",
       "ch1_views": 0,
-      "ch2_views": 163,
+      "ch2_views": 162,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 163
+      "total_views": 162
     },
     {
       "date": "2026-11-25",
       "ch1_views": 0,
-      "ch2_views": 170,
+      "ch2_views": 169,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 170
+      "total_views": 169
     },
     {
       "date": "2026-11-26",
       "ch1_views": 0,
-      "ch2_views": 186,
+      "ch2_views": 185,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 186
+      "total_views": 185
     },
     {
       "date": "2026-11-28",
       "ch1_views": 0,
-      "ch2_views": 205,
+      "ch2_views": 204,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 205
+      "total_views": 204
     },
     {
       "date": "2026-11-29",
@@ -418,6 +418,14 @@
     },
     {
       "date": "2026-12-16",
+      "ch1_views": 0,
+      "ch2_views": 367,
+      "ch3_views": 0,
+      "ch4_views": 0,
+      "total_views": 367
+    },
+    {
+      "date": "2026-12-17",
       "ch1_views": 0,
       "ch2_views": 367,
       "ch3_views": 0,
@@ -968,6 +976,16 @@
       ],
       "runs": [
         {
+          "id": 294,
+          "channel_id": "channel_1",
+          "slot": 1,
+          "run_date": "2026-12-17",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-17T21:03:46.205039+00:00"
+        },
+        {
           "id": 293,
           "channel_id": "channel_1",
           "slot": 3,
@@ -1156,16 +1174,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-11T17:33:14.628926+00:00"
-        },
-        {
-          "id": 274,
-          "channel_id": "channel_1",
-          "slot": 2,
-          "run_date": "2026-12-11",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-11T12:13:38.868273+00:00"
         }
       ]
     },
@@ -1216,85 +1224,85 @@
       "view_history": [
         {
           "date": "2026-11-12",
-          "views": 15,
-          "uploads": 2,
-          "cumulative_views": 15
+          "views": 14,
+          "uploads": 1,
+          "cumulative_views": 14
         },
         {
           "date": "2026-11-13",
           "views": 18,
           "uploads": 1,
-          "cumulative_views": 33
+          "cumulative_views": 32
         },
         {
           "date": "2026-11-14",
           "views": 25,
           "uploads": 1,
-          "cumulative_views": 58
+          "cumulative_views": 57
         },
         {
           "date": "2026-11-15",
           "views": 41,
           "uploads": 1,
-          "cumulative_views": 99
+          "cumulative_views": 98
         },
         {
           "date": "2026-11-17",
           "views": 6,
           "uploads": 1,
-          "cumulative_views": 105
+          "cumulative_views": 104
         },
         {
           "date": "2026-11-19",
           "views": 6,
           "uploads": 1,
-          "cumulative_views": 111
+          "cumulative_views": 110
         },
         {
           "date": "2026-11-20",
           "views": 16,
           "uploads": 1,
-          "cumulative_views": 127
+          "cumulative_views": 126
         },
         {
           "date": "2026-11-21",
           "views": 14,
           "uploads": 1,
-          "cumulative_views": 141
+          "cumulative_views": 140
         },
         {
           "date": "2026-11-22",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 151
+          "cumulative_views": 150
         },
         {
           "date": "2026-11-24",
           "views": 12,
           "uploads": 1,
-          "cumulative_views": 163
+          "cumulative_views": 162
         },
         {
           "date": "2026-11-25",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 170
+          "cumulative_views": 169
         },
         {
           "date": "2026-11-26",
           "views": 16,
           "uploads": 1,
-          "cumulative_views": 186
+          "cumulative_views": 185
         },
         {
           "date": "2026-11-28",
           "views": 19,
           "uploads": 2,
-          "cumulative_views": 205
+          "cumulative_views": 204
         },
         {
           "date": "2026-11-29",
-          "views": 44,
+          "views": 45,
           "uploads": 1,
           "cumulative_views": 249
         },
@@ -1381,9 +1389,29 @@
           "views": 3,
           "uploads": 1,
           "cumulative_views": 367
+        },
+        {
+          "date": "2026-12-17",
+          "views": 0,
+          "uploads": 1,
+          "cumulative_views": 367
         }
       ],
       "videos": [
+        {
+          "channel_id": "channel_2",
+          "channel_name": "Taste & Tales",
+          "tiktok_id": "7720328547130150157",
+          "youtube_id": "Xx2xe4xRkg8",
+          "title": "Creamy Garlic Butter Chicken Meatballs \u2728",
+          "tiktok_views": 14000,
+          "youtube_views": 0,
+          "youtube_likes": 0,
+          "youtube_comments": 0,
+          "thumbnail": "https://i.ytimg.com/vi/Xx2xe4xRkg8/hqdefault.jpg",
+          "status": "uploaded",
+          "uploaded_at": "2026-12-17T20:30:45Z"
+        },
         {
           "channel_id": "channel_2",
           "channel_name": "Taste & Tales",
@@ -1587,7 +1615,7 @@
           "youtube_id": "NFpwxKBve6s",
           "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
           "tiktok_views": 829,
-          "youtube_views": 44,
+          "youtube_views": 45,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -1789,20 +1817,6 @@
           "thumbnail": "https://i.ytimg.com/vi/ChO2JB9cVFw/hqdefault.jpg",
           "status": "uploaded",
           "uploaded_at": "2026-11-12T22:17:47Z"
-        },
-        {
-          "channel_id": "channel_2",
-          "channel_name": "Taste & Tales",
-          "tiktok_id": "7655709262731119885",
-          "youtube_id": "bVZcjQ242ao",
-          "title": "The Most Delicious Recipe You Need To Try! \ud83c\udf73\u2728",
-          "tiktok_views": 2488,
-          "youtube_views": 1,
-          "youtube_likes": 0,
-          "youtube_comments": 0,
-          "thumbnail": "https://i.ytimg.com/vi/bVZcjQ242ao/hqdefault.jpg",
-          "status": "uploaded",
-          "uploaded_at": "2026-11-12T02:56:16Z"
         }
       ],
       "runs": [
@@ -3341,6 +3355,20 @@
     {
       "channel_id": "channel_2",
       "channel_name": "Taste & Tales",
+      "tiktok_id": "7720328547130150157",
+      "youtube_id": "Xx2xe4xRkg8",
+      "title": "Creamy Garlic Butter Chicken Meatballs \u2728",
+      "tiktok_views": 14000,
+      "youtube_views": 0,
+      "youtube_likes": 0,
+      "youtube_comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/Xx2xe4xRkg8/hqdefault.jpg",
+      "status": "uploaded",
+      "uploaded_at": "2026-12-17T20:30:45Z"
+    },
+    {
+      "channel_id": "channel_2",
+      "channel_name": "Taste & Tales",
       "tiktok_id": "7719959366153047310",
       "youtube_id": "umrmA4ZPXPY",
       "title": "No-Bake Caramel Banana Roll \ud83c\udf4c",
@@ -3541,7 +3569,7 @@
       "youtube_id": "NFpwxKBve6s",
       "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
       "tiktok_views": 829,
-      "youtube_views": 44,
+      "youtube_views": 45,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -3757,20 +3785,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ChO2JB9cVFw/hqdefault.jpg",
       "status": "uploaded",
       "uploaded_at": "2026-11-12T22:17:47Z"
-    },
-    {
-      "channel_id": "channel_2",
-      "channel_name": "Taste & Tales",
-      "tiktok_id": "7655709262731119885",
-      "youtube_id": "bVZcjQ242ao",
-      "title": "The Most Delicious Recipe You Need To Try! \ud83c\udf73\u2728",
-      "tiktok_views": 2488,
-      "youtube_views": 1,
-      "youtube_likes": 0,
-      "youtube_comments": 0,
-      "thumbnail": "https://i.ytimg.com/vi/bVZcjQ242ao/hqdefault.jpg",
-      "status": "uploaded",
-      "uploaded_at": "2026-11-12T02:56:16Z"
     },
     {
       "channel_id": "channel_1",
@@ -5421,6 +5435,16 @@
     ],
     "runs": [
       {
+        "id": 294,
+        "channel_id": "channel_1",
+        "slot": 1,
+        "run_date": "2026-12-17",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-17T21:03:46.205039+00:00"
+      },
+      {
         "id": 293,
         "channel_id": "channel_1",
         "slot": 3,
@@ -5609,16 +5633,6 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-11T17:33:14.628926+00:00"
-      },
-      {
-        "id": 274,
-        "channel_id": "channel_1",
-        "slot": 2,
-        "run_date": "2026-12-11",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-11T12:13:38.868273+00:00"
       }
     ]
   },
@@ -5655,6 +5669,16 @@
     }
   },
   "runs": [
+    {
+      "id": 294,
+      "channel_id": "channel_1",
+      "slot": 1,
+      "run_date": "2026-12-17",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-17T21:03:46.205039+00:00"
+    },
     {
       "id": 293,
       "channel_id": "channel_1",
@@ -5844,17 +5868,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-11T17:33:14.628926+00:00"
-    },
-    {
-      "id": 274,
-      "channel_id": "channel_1",
-      "slot": 2,
-      "run_date": "2026-12-11",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-11T12:13:38.868273+00:00"
     }
   ],
-  "last_updated": "2026-12-17T20:30:18.569835+00:00"
+  "last_updated": "2026-12-17T21:03:51.332563+00:00"
 }
