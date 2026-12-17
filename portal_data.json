@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 478,
-    "total_views": 141891,
+    "total_views": 141878,
     "total_likes": 16,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -442,7 +442,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1029,
+      "total_views": 1031,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -1185,7 +1185,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 8,
       "total_uploads": 195,
-      "total_views": 2578,
+      "total_views": 2563,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -2544,6 +2544,16 @@
       ],
       "runs": [
         {
+          "id": 258,
+          "channel_id": "channel_3",
+          "slot": 3,
+          "run_date": "2026-12-17",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-17T07:13:39.600453+00:00"
+        },
+        {
           "id": 257,
           "channel_id": "channel_3",
           "slot": 2,
@@ -2732,16 +2742,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-12-11T11:35:02.987088+00:00"
-        },
-        {
-          "id": 238,
-          "channel_id": "channel_3",
-          "slot": 1,
-          "run_date": "2026-12-11",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-12-11T08:32:02.095366+00:00"
         }
       ]
     },
@@ -4895,7 +4895,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1029,
+    "total_views": 1031,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5624,7 +5624,7 @@
   },
   "kpis": {
     "total_uploads": 478,
-    "total_views": 141891,
+    "total_views": 141878,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-11T08:25:23.417666+00:00"
     }
   ],
-  "last_updated": "2026-12-17T06:52:53.976756+00:00"
+  "last_updated": "2026-12-17T07:13:44.270443+00:00"
 }
