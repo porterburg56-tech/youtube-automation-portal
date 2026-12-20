@@ -291,101 +291,93 @@
     {
       "date": "2026-11-29",
       "ch1_views": 0,
-      "ch2_views": 228,
+      "ch2_views": 235,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 228
+      "total_views": 235
     },
     {
       "date": "2026-12-01",
       "ch1_views": 0,
-      "ch2_views": 240,
+      "ch2_views": 248,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 240
+      "total_views": 248
     },
     {
       "date": "2026-12-02",
       "ch1_views": 0,
-      "ch2_views": 247,
+      "ch2_views": 255,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 247
+      "total_views": 255
     },
     {
       "date": "2026-12-03",
       "ch1_views": 0,
-      "ch2_views": 250,
+      "ch2_views": 258,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 250
+      "total_views": 258
     },
     {
       "date": "2026-12-04",
       "ch1_views": 0,
-      "ch2_views": 253,
+      "ch2_views": 261,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 253
+      "total_views": 261
     },
     {
       "date": "2026-12-05",
       "ch1_views": 0,
-      "ch2_views": 256,
+      "ch2_views": 264,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 256
+      "total_views": 264
     },
     {
       "date": "2026-12-06",
       "ch1_views": 0,
-      "ch2_views": 267,
+      "ch2_views": 275,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 267
+      "total_views": 275
     },
     {
       "date": "2026-12-08",
       "ch1_views": 0,
-      "ch2_views": 277,
+      "ch2_views": 285,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 277
+      "total_views": 285
     },
     {
       "date": "2026-12-09",
       "ch1_views": 0,
-      "ch2_views": 286,
+      "ch2_views": 294,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 286
+      "total_views": 294
     },
     {
       "date": "2026-12-10",
       "ch1_views": 0,
-      "ch2_views": 299,
+      "ch2_views": 307,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 299
+      "total_views": 307
     },
     {
       "date": "2026-12-11",
       "ch1_views": 0,
-      "ch2_views": 318,
+      "ch2_views": 326,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 318
+      "total_views": 326
     },
     {
       "date": "2026-12-13",
-      "ch1_views": 0,
-      "ch2_views": 337,
-      "ch3_views": 0,
-      "ch4_views": 0,
-      "total_views": 337
-    },
-    {
-      "date": "2026-12-14",
       "ch1_views": 0,
       "ch2_views": 346,
       "ch3_views": 0,
@@ -393,44 +385,52 @@
       "total_views": 346
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 353,
+      "ch2_views": 355,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 353
+      "total_views": 355
+    },
+    {
+      "date": "2026-12-15",
+      "ch1_views": 0,
+      "ch2_views": 362,
+      "ch3_views": 0,
+      "ch4_views": 0,
+      "total_views": 362
     },
     {
       "date": "2026-12-16",
       "ch1_views": 0,
-      "ch2_views": 357,
+      "ch2_views": 366,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 357
+      "total_views": 366
     },
     {
       "date": "2026-12-17",
       "ch1_views": 0,
-      "ch2_views": 357,
+      "ch2_views": 366,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 357
+      "total_views": 366
     },
     {
       "date": "2026-12-18",
       "ch1_views": 0,
-      "ch2_views": 367,
+      "ch2_views": 376,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 367
+      "total_views": 376
     },
     {
       "date": "2026-12-20",
       "ch1_views": 0,
-      "ch2_views": 367,
+      "ch2_views": 377,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 367
+      "total_views": 377
     }
   ],
   "channels": {
@@ -1290,111 +1290,111 @@
         },
         {
           "date": "2026-11-29",
-          "views": 51,
+          "views": 58,
           "uploads": 1,
-          "cumulative_views": 228
+          "cumulative_views": 235
         },
         {
           "date": "2026-12-01",
-          "views": 12,
+          "views": 13,
           "uploads": 1,
-          "cumulative_views": 240
+          "cumulative_views": 248
         },
         {
           "date": "2026-12-02",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 247
+          "cumulative_views": 255
         },
         {
           "date": "2026-12-03",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 250
+          "cumulative_views": 258
         },
         {
           "date": "2026-12-04",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 253
+          "cumulative_views": 261
         },
         {
           "date": "2026-12-05",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 256
+          "cumulative_views": 264
         },
         {
           "date": "2026-12-06",
           "views": 11,
           "uploads": 1,
-          "cumulative_views": 267
+          "cumulative_views": 275
         },
         {
           "date": "2026-12-08",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 277
+          "cumulative_views": 285
         },
         {
           "date": "2026-12-09",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 286
+          "cumulative_views": 294
         },
         {
           "date": "2026-12-10",
           "views": 13,
           "uploads": 1,
-          "cumulative_views": 299
+          "cumulative_views": 307
         },
         {
           "date": "2026-12-11",
           "views": 19,
           "uploads": 1,
-          "cumulative_views": 318
+          "cumulative_views": 326
         },
         {
           "date": "2026-12-13",
-          "views": 19,
+          "views": 20,
           "uploads": 1,
-          "cumulative_views": 337
+          "cumulative_views": 346
         },
         {
           "date": "2026-12-14",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 346
+          "cumulative_views": 355
         },
         {
           "date": "2026-12-15",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 353
+          "cumulative_views": 362
         },
         {
           "date": "2026-12-16",
           "views": 4,
           "uploads": 1,
-          "cumulative_views": 357
+          "cumulative_views": 366
         },
         {
           "date": "2026-12-17",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 357
+          "cumulative_views": 366
         },
         {
           "date": "2026-12-18",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 367
+          "cumulative_views": 376
         },
         {
           "date": "2026-12-20",
-          "views": 0,
+          "views": 1,
           "uploads": 1,
-          "cumulative_views": 367
+          "cumulative_views": 377
         }
       ],
       "videos": [
@@ -1405,7 +1405,7 @@
           "youtube_id": "NhKPG0IoMCA",
           "title": "Mini Cheesy Ham Omelet Muffins \ud83e\uddc0\ud83c\udf73",
           "tiktok_views": 61400,
-          "youtube_views": 0,
+          "youtube_views": 1,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NhKPG0IoMCA/hqdefault.jpg",
@@ -1489,7 +1489,7 @@
           "youtube_id": "aZXPHfI3OzE",
           "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
           "tiktok_views": 25600,
-          "youtube_views": 19,
+          "youtube_views": 20,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -1629,7 +1629,7 @@
           "youtube_id": "8UH1rSS8yVY",
           "title": "Creamy Bacon & Brie Cheese Pasta \u2728",
           "tiktok_views": 35400,
-          "youtube_views": 12,
+          "youtube_views": 13,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/8UH1rSS8yVY/hqdefault.jpg",
@@ -1643,7 +1643,7 @@
           "youtube_id": "NFpwxKBve6s",
           "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
           "tiktok_views": 829,
-          "youtube_views": 51,
+          "youtube_views": 58,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -1820,6 +1820,16 @@
         }
       ],
       "runs": [
+        {
+          "id": 384,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-20",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-20T19:44:20.268109+00:00"
+        },
         {
           "id": 383,
           "channel_id": "channel_2",
@@ -2009,16 +2019,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-17T02:05:50.228142+00:00"
-        },
-        {
-          "id": 364,
-          "channel_id": "channel_2",
-          "slot": 1,
-          "run_date": "2026-12-16",
-          "status": "success",
-          "video_id": "umrmA4ZPXPY",
-          "error_message": null,
-          "created_at": "2026-12-16T23:04:34.593565+00:00"
         }
       ]
     },
@@ -3359,7 +3359,7 @@
       "youtube_id": "NhKPG0IoMCA",
       "title": "Mini Cheesy Ham Omelet Muffins \ud83e\uddc0\ud83c\udf73",
       "tiktok_views": 61400,
-      "youtube_views": 0,
+      "youtube_views": 1,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NhKPG0IoMCA/hqdefault.jpg",
@@ -3443,7 +3443,7 @@
       "youtube_id": "aZXPHfI3OzE",
       "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
       "tiktok_views": 25600,
-      "youtube_views": 19,
+      "youtube_views": 20,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -3583,7 +3583,7 @@
       "youtube_id": "8UH1rSS8yVY",
       "title": "Creamy Bacon & Brie Cheese Pasta \u2728",
       "tiktok_views": 35400,
-      "youtube_views": 12,
+      "youtube_views": 13,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/8UH1rSS8yVY/hqdefault.jpg",
@@ -3597,7 +3597,7 @@
       "youtube_id": "NFpwxKBve6s",
       "title": "Chocolate-Filled Puff Pastry Baked Apples \ud83c\udf4e\ud83c\udf6b",
       "tiktok_views": 829,
-      "youtube_views": 51,
+      "youtube_views": 58,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/NFpwxKBve6s/hqdefault.jpg",
@@ -5870,5 +5870,5 @@
       "created_at": "2026-12-14T06:59:57.889083+00:00"
     }
   ],
-  "last_updated": "2026-12-20T07:32:20.603058+00:00"
+  "last_updated": "2026-12-20T19:44:24.209581+00:00"
 }
