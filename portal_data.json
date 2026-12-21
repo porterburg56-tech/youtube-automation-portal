@@ -1,6 +1,6 @@
 {
   "cumulative": {
-    "total_uploads": 481,
+    "total_uploads": 482,
     "total_views": 141952,
     "total_likes": 16,
     "total_subscribers": 88,
@@ -379,58 +379,58 @@
     {
       "date": "2026-12-13",
       "ch1_views": 0,
-      "ch2_views": 346,
+      "ch2_views": 348,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 346
+      "total_views": 348
     },
     {
       "date": "2026-12-14",
       "ch1_views": 0,
-      "ch2_views": 355,
+      "ch2_views": 357,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 355
+      "total_views": 357
     },
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 362,
+      "ch2_views": 364,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 362
+      "total_views": 364
     },
     {
       "date": "2026-12-16",
       "ch1_views": 0,
-      "ch2_views": 366,
+      "ch2_views": 368,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 366
+      "total_views": 368
     },
     {
       "date": "2026-12-17",
       "ch1_views": 0,
-      "ch2_views": 366,
+      "ch2_views": 368,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 366
+      "total_views": 368
     },
     {
       "date": "2026-12-18",
       "ch1_views": 0,
-      "ch2_views": 376,
+      "ch2_views": 378,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 376
+      "total_views": 378
     },
     {
       "date": "2026-12-20",
       "ch1_views": 0,
-      "ch2_views": 377,
+      "ch2_views": 379,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 377
+      "total_views": 379
     }
   ],
   "channels": {
@@ -1192,7 +1192,7 @@
       "avatar_letter": "T",
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
-      "total_uploads": 198,
+      "total_uploads": 199,
       "total_views": 2631,
       "total_likes": 0,
       "upcoming": {
@@ -1356,45 +1356,45 @@
         },
         {
           "date": "2026-12-13",
-          "views": 20,
+          "views": 22,
           "uploads": 1,
-          "cumulative_views": 346
+          "cumulative_views": 348
         },
         {
           "date": "2026-12-14",
           "views": 9,
           "uploads": 1,
-          "cumulative_views": 355
+          "cumulative_views": 357
         },
         {
           "date": "2026-12-15",
           "views": 7,
           "uploads": 1,
-          "cumulative_views": 362
+          "cumulative_views": 364
         },
         {
           "date": "2026-12-16",
           "views": 4,
           "uploads": 1,
-          "cumulative_views": 366
+          "cumulative_views": 368
         },
         {
           "date": "2026-12-17",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 366
+          "cumulative_views": 368
         },
         {
           "date": "2026-12-18",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 376
+          "cumulative_views": 378
         },
         {
           "date": "2026-12-20",
           "views": 1,
           "uploads": 1,
-          "cumulative_views": 377
+          "cumulative_views": 379
         }
       ],
       "videos": [
@@ -1489,7 +1489,7 @@
           "youtube_id": "aZXPHfI3OzE",
           "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
           "tiktok_views": 25600,
-          "youtube_views": 20,
+          "youtube_views": 22,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -1821,6 +1821,16 @@
       ],
       "runs": [
         {
+          "id": 385,
+          "channel_id": "channel_2",
+          "slot": 2,
+          "run_date": "2026-12-21",
+          "status": "success",
+          "video_id": "2He-WYjbkY8",
+          "error_message": null,
+          "created_at": "2026-12-21T01:12:47.446694+00:00"
+        },
+        {
           "id": 384,
           "channel_id": "channel_2",
           "slot": 1,
@@ -2009,16 +2019,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-17T06:52:08.772602+00:00"
-        },
-        {
-          "id": 365,
-          "channel_id": "channel_2",
-          "slot": 2,
-          "run_date": "2026-12-17",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-17T02:05:50.228142+00:00"
         }
       ]
     },
@@ -3443,7 +3443,7 @@
       "youtube_id": "aZXPHfI3OzE",
       "title": "Cheesy Ham & Tomato Stuffed French Toast Bake \u2728",
       "tiktok_views": 25600,
-      "youtube_views": 20,
+      "youtube_views": 22,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/aZXPHfI3OzE/hqdefault.jpg",
@@ -5637,7 +5637,7 @@
     ]
   },
   "kpis": {
-    "total_uploads": 481,
+    "total_uploads": 482,
     "total_views": 141952,
     "total_likes": 16,
     "videos_per_day": 12
@@ -5870,5 +5870,5 @@
       "created_at": "2026-12-14T10:56:55.817548+00:00"
     }
   ],
-  "last_updated": "2026-12-20T20:39:15.679944+00:00"
+  "last_updated": "2026-12-21T01:12:51.730969+00:00"
 }
