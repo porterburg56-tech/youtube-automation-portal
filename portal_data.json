@@ -154,51 +154,51 @@
     },
     {
       "date": "2026-11-01",
-      "ch1_views": 219,
+      "ch1_views": 218,
       "ch2_views": 0,
       "ch3_views": 185,
       "ch4_views": 0,
-      "total_views": 404
+      "total_views": 403
     },
     {
       "date": "2026-11-02",
-      "ch1_views": 222,
+      "ch1_views": 221,
       "ch2_views": 0,
       "ch3_views": 218,
       "ch4_views": 0,
-      "total_views": 440
+      "total_views": 439
     },
     {
       "date": "2026-11-03",
-      "ch1_views": 239,
+      "ch1_views": 238,
       "ch2_views": 0,
       "ch3_views": 226,
       "ch4_views": 0,
-      "total_views": 465
+      "total_views": 464
     },
     {
       "date": "2026-11-04",
-      "ch1_views": 245,
+      "ch1_views": 244,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 245
+      "total_views": 244
     },
     {
       "date": "2026-11-10",
-      "ch1_views": 268,
+      "ch1_views": 267,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 268
+      "total_views": 267
     },
     {
       "date": "2026-11-16",
-      "ch1_views": 271,
+      "ch1_views": 270,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 271
+      "total_views": 270
     },
     {
       "date": "2026-11-17",
@@ -419,10 +419,10 @@
     {
       "date": "2026-12-21",
       "ch1_views": 0,
-      "ch2_views": 352,
+      "ch2_views": 354,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 352
+      "total_views": 354
     }
   ],
   "channels": {
@@ -509,39 +509,39 @@
         },
         {
           "date": "2026-11-01",
-          "views": 158,
+          "views": 157,
           "uploads": 3,
-          "cumulative_views": 219
+          "cumulative_views": 218
         },
         {
           "date": "2026-11-02",
           "views": 3,
           "uploads": 3,
-          "cumulative_views": 222
+          "cumulative_views": 221
         },
         {
           "date": "2026-11-03",
           "views": 17,
           "uploads": 3,
-          "cumulative_views": 239
+          "cumulative_views": 238
         },
         {
           "date": "2026-11-04",
           "views": 6,
           "uploads": 2,
-          "cumulative_views": 245
+          "cumulative_views": 244
         },
         {
           "date": "2026-11-10",
           "views": 23,
           "uploads": 1,
-          "cumulative_views": 268
+          "cumulative_views": 267
         },
         {
           "date": "2026-11-16",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 271
+          "cumulative_views": 270
         }
       ],
       "videos": [
@@ -706,7 +706,7 @@
           "youtube_id": "TzwyYFLz8_U",
           "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
           "tiktok_views": 4477,
-          "youtube_views": 137,
+          "youtube_views": 136,
           "youtube_likes": 1,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -1378,9 +1378,9 @@
         },
         {
           "date": "2026-12-21",
-          "views": 15,
+          "views": 17,
           "uploads": 2,
-          "cumulative_views": 352
+          "cumulative_views": 354
         }
       ],
       "videos": [
@@ -1405,7 +1405,7 @@
           "youtube_id": "2He-WYjbkY8",
           "title": "Cheesy Mushroom & Meatball Puff Pastry Pie \u2728",
           "tiktok_views": 16200,
-          "youtube_views": 15,
+          "youtube_views": 17,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/2He-WYjbkY8/hqdefault.jpg",
@@ -2544,6 +2544,16 @@
       ],
       "runs": [
         {
+          "id": 271,
+          "channel_id": "channel_3",
+          "slot": 1,
+          "run_date": "2026-12-21",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-21T23:33:20.168528+00:00"
+        },
+        {
           "id": 270,
           "channel_id": "channel_3",
           "slot": 3,
@@ -2732,16 +2742,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-12-15T20:17:16.005268+00:00"
-        },
-        {
-          "id": 251,
-          "channel_id": "channel_3",
-          "slot": 2,
-          "run_date": "2026-12-15",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-12-15T16:02:16.242148+00:00"
         }
       ]
     },
@@ -3359,7 +3359,7 @@
       "youtube_id": "2He-WYjbkY8",
       "title": "Cheesy Mushroom & Meatball Puff Pastry Pie \u2728",
       "tiktok_views": 16200,
-      "youtube_views": 15,
+      "youtube_views": 17,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/2He-WYjbkY8/hqdefault.jpg",
@@ -3989,7 +3989,7 @@
       "youtube_id": "TzwyYFLz8_U",
       "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
       "tiktok_views": 4477,
-      "youtube_views": 137,
+      "youtube_views": 136,
       "youtube_likes": 1,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -4962,39 +4962,39 @@
       },
       {
         "date": "2026-11-01",
-        "views": 158,
+        "views": 157,
         "uploads": 3,
-        "cumulative_views": 219
+        "cumulative_views": 218
       },
       {
         "date": "2026-11-02",
         "views": 3,
         "uploads": 3,
-        "cumulative_views": 222
+        "cumulative_views": 221
       },
       {
         "date": "2026-11-03",
         "views": 17,
         "uploads": 3,
-        "cumulative_views": 239
+        "cumulative_views": 238
       },
       {
         "date": "2026-11-04",
         "views": 6,
         "uploads": 2,
-        "cumulative_views": 245
+        "cumulative_views": 244
       },
       {
         "date": "2026-11-10",
         "views": 23,
         "uploads": 1,
-        "cumulative_views": 268
+        "cumulative_views": 267
       },
       {
         "date": "2026-11-16",
         "views": 3,
         "uploads": 1,
-        "cumulative_views": 271
+        "cumulative_views": 270
       }
     ],
     "videos": [
@@ -5159,7 +5159,7 @@
         "youtube_id": "TzwyYFLz8_U",
         "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
         "tiktok_views": 4477,
-        "youtube_views": 137,
+        "youtube_views": 136,
         "youtube_likes": 1,
         "youtube_comments": 0,
         "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-15T16:56:51.131755+00:00"
     }
   ],
-  "last_updated": "2026-12-21T23:30:37.567539+00:00"
+  "last_updated": "2026-12-21T23:33:24.469885+00:00"
 }
