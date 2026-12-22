@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 483,
-    "total_views": 142007,
+    "total_views": 142008,
     "total_likes": 16,
     "total_subscribers": 88,
     "channels_count": 4,
@@ -442,7 +442,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1036,
+      "total_views": 1037,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 307,
+          "channel_id": "channel_1",
+          "slot": 3,
+          "run_date": "2026-12-22",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-22T08:24:54.243404+00:00"
+        },
+        {
           "id": 306,
           "channel_id": "channel_1",
           "slot": 2,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-16T07:57:13.104510+00:00"
-        },
-        {
-          "id": 287,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-12-15",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-15T21:07:20.754168+00:00"
         }
       ]
     },
@@ -4895,7 +4895,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1036,
+    "total_views": 1037,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 307,
+        "channel_id": "channel_1",
+        "slot": 3,
+        "run_date": "2026-12-22",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-22T08:24:54.243404+00:00"
+      },
+      {
         "id": 306,
         "channel_id": "channel_1",
         "slot": 2,
@@ -5609,22 +5619,12 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-16T07:57:13.104510+00:00"
-      },
-      {
-        "id": 287,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-12-15",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-15T21:07:20.754168+00:00"
       }
     ]
   },
   "kpis": {
     "total_uploads": 483,
-    "total_views": 142007,
+    "total_views": 142008,
     "total_likes": 16,
     "videos_per_day": 12
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 307,
+      "channel_id": "channel_1",
+      "slot": 3,
+      "run_date": "2026-12-22",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-22T08:24:54.243404+00:00"
+    },
     {
       "id": 306,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-16T07:57:13.104510+00:00"
-    },
-    {
-      "id": 287,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-12-15",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-15T21:07:20.754168+00:00"
     }
   ],
-  "last_updated": "2026-12-22T07:40:36.978935+00:00"
+  "last_updated": "2026-12-22T08:24:58.432105+00:00"
 }
