@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 316,
+          "channel_id": "channel_1",
+          "slot": 3,
+          "run_date": "2026-12-25",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-25T08:30:40.847160+00:00"
+        },
+        {
           "id": 315,
           "channel_id": "channel_1",
           "slot": 2,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-18T21:01:53.118768+00:00"
-        },
-        {
-          "id": 296,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-12-18",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-18T07:42:24.003390+00:00"
         }
       ]
     },
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 316,
+        "channel_id": "channel_1",
+        "slot": 3,
+        "run_date": "2026-12-25",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-25T08:30:40.847160+00:00"
+      },
+      {
         "id": 315,
         "channel_id": "channel_1",
         "slot": 2,
@@ -5609,16 +5619,6 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-18T21:01:53.118768+00:00"
-      },
-      {
-        "id": 296,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-12-18",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-18T07:42:24.003390+00:00"
       }
     ]
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 316,
+      "channel_id": "channel_1",
+      "slot": 3,
+      "run_date": "2026-12-25",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-25T08:30:40.847160+00:00"
+    },
     {
       "id": 315,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-18T21:01:53.118768+00:00"
-    },
-    {
-      "id": 296,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-12-18",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-18T07:42:24.003390+00:00"
     }
   ],
-  "last_updated": "2026-12-25T08:30:20.075278+00:00"
+  "last_updated": "2026-12-25T08:30:43.934436+00:00"
 }
