@@ -363,66 +363,66 @@
     {
       "date": "2026-12-15",
       "ch1_views": 0,
-      "ch2_views": 359,
+      "ch2_views": 360,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 359
+      "total_views": 360
     },
     {
       "date": "2026-12-16",
       "ch1_views": 0,
-      "ch2_views": 363,
+      "ch2_views": 364,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 363
+      "total_views": 364
     },
     {
       "date": "2026-12-17",
       "ch1_views": 0,
-      "ch2_views": 363,
+      "ch2_views": 364,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 363
+      "total_views": 364
     },
     {
       "date": "2026-12-18",
       "ch1_views": 0,
-      "ch2_views": 373,
+      "ch2_views": 374,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 373
+      "total_views": 374
     },
     {
       "date": "2026-12-20",
       "ch1_views": 0,
-      "ch2_views": 376,
+      "ch2_views": 377,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 376
+      "total_views": 377
     },
     {
       "date": "2026-12-21",
       "ch1_views": 0,
-      "ch2_views": 400,
+      "ch2_views": 401,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 400
+      "total_views": 401
     },
     {
       "date": "2026-12-22",
       "ch1_views": 0,
-      "ch2_views": 406,
+      "ch2_views": 407,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 406
+      "total_views": 407
     },
     {
       "date": "2026-12-25",
       "ch1_views": 0,
-      "ch2_views": 406,
+      "ch2_views": 407,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 406
+      "total_views": 407
     }
   ],
   "channels": {
@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 319,
+          "channel_id": "channel_1",
+          "slot": 3,
+          "run_date": "2026-12-26",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-26T08:05:32.143629+00:00"
+        },
+        {
           "id": 318,
           "channel_id": "channel_1",
           "slot": 2,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-19T20:10:53.731155+00:00"
-        },
-        {
-          "id": 299,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-12-19",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-19T07:23:02.325056+00:00"
         }
       ]
     },
@@ -1336,51 +1336,51 @@
         },
         {
           "date": "2026-12-15",
-          "views": 22,
+          "views": 23,
           "uploads": 1,
-          "cumulative_views": 359
+          "cumulative_views": 360
         },
         {
           "date": "2026-12-16",
           "views": 4,
           "uploads": 1,
-          "cumulative_views": 363
+          "cumulative_views": 364
         },
         {
           "date": "2026-12-17",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 363
+          "cumulative_views": 364
         },
         {
           "date": "2026-12-18",
           "views": 10,
           "uploads": 1,
-          "cumulative_views": 373
+          "cumulative_views": 374
         },
         {
           "date": "2026-12-20",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 376
+          "cumulative_views": 377
         },
         {
           "date": "2026-12-21",
           "views": 24,
           "uploads": 2,
-          "cumulative_views": 400
+          "cumulative_views": 401
         },
         {
           "date": "2026-12-22",
           "views": 6,
           "uploads": 1,
-          "cumulative_views": 406
+          "cumulative_views": 407
         },
         {
           "date": "2026-12-25",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 406
+          "cumulative_views": 407
         }
       ],
       "videos": [
@@ -1503,7 +1503,7 @@
           "youtube_id": "RsX8KlE8xXE",
           "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
           "tiktok_views": 803,
-          "youtube_views": 22,
+          "youtube_views": 23,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -3457,7 +3457,7 @@
       "youtube_id": "RsX8KlE8xXE",
       "title": "Golden Crispy Salmon & Spinach Puff Pastry \u2728",
       "tiktok_views": 803,
-      "youtube_views": 22,
+      "youtube_views": 23,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/RsX8KlE8xXE/hqdefault.jpg",
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 319,
+        "channel_id": "channel_1",
+        "slot": 3,
+        "run_date": "2026-12-26",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-26T08:05:32.143629+00:00"
+      },
+      {
         "id": 318,
         "channel_id": "channel_1",
         "slot": 2,
@@ -5609,16 +5619,6 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-19T20:10:53.731155+00:00"
-      },
-      {
-        "id": 299,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-12-19",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-19T07:23:02.325056+00:00"
       }
     ]
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 319,
+      "channel_id": "channel_1",
+      "slot": 3,
+      "run_date": "2026-12-26",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-26T08:05:32.143629+00:00"
+    },
     {
       "id": 318,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-19T20:10:53.731155+00:00"
-    },
-    {
-      "id": 299,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-12-19",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-19T07:23:02.325056+00:00"
     }
   ],
-  "last_updated": "2026-12-26T07:28:47.426678+00:00"
+  "last_updated": "2026-12-26T08:05:36.866611+00:00"
 }
