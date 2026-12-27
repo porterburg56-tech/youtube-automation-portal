@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 486,
-    "total_views": 142126,
+    "total_views": 142127,
     "total_likes": 18,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -442,7 +442,7 @@
       "category": "Comedy & Toddler Moments",
       "subscribers": 0,
       "total_uploads": 159,
-      "total_views": 1039,
+      "total_views": 1040,
       "total_likes": 2,
       "upcoming": {
         "slot1": {
@@ -3135,6 +3135,16 @@
       ],
       "runs": [
         {
+          "id": 281,
+          "channel_id": "channel_4",
+          "slot": 3,
+          "run_date": "2026-12-27",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted Drive videos found.",
+          "created_at": "2026-12-27T07:27:26.075524+00:00"
+        },
+        {
           "id": 280,
           "channel_id": "channel_4",
           "slot": 2,
@@ -3323,16 +3333,6 @@
           "video_id": null,
           "error_message": "No unposted Drive videos found.",
           "created_at": "2026-12-21T01:23:59.277000+00:00"
-        },
-        {
-          "id": 261,
-          "channel_id": "channel_4",
-          "slot": 1,
-          "run_date": "2026-12-20",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted Drive videos found.",
-          "created_at": "2026-12-20T20:39:11.666301+00:00"
         }
       ]
     }
@@ -4895,7 +4895,7 @@
     "category": "Comedy & Toddler Moments",
     "subscribers": 0,
     "total_uploads": 159,
-    "total_views": 1039,
+    "total_views": 1040,
     "total_likes": 2,
     "upcoming": {
       "slot1": {
@@ -5624,7 +5624,7 @@
   },
   "kpis": {
     "total_uploads": 486,
-    "total_views": 142126,
+    "total_views": 142127,
     "total_likes": 18,
     "videos_per_day": 12
   },
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-20T20:31:24.685864+00:00"
     }
   ],
-  "last_updated": "2026-12-27T07:08:06.563721+00:00"
+  "last_updated": "2026-12-27T07:27:29.893795+00:00"
 }
