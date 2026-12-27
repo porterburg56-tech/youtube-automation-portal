@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 486,
-    "total_views": 142111,
+    "total_views": 142126,
     "total_likes": 18,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 321,
+          "channel_id": "channel_1",
+          "slot": 2,
+          "run_date": "2026-12-27",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-27T02:45:03.886144+00:00"
+        },
+        {
           "id": 320,
           "channel_id": "channel_1",
           "slot": 1,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-20T20:31:24.685864+00:00"
-        },
-        {
-          "id": 301,
-          "channel_id": "channel_1",
-          "slot": 3,
-          "run_date": "2026-12-20",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-20T07:32:16.852984+00:00"
         }
       ]
     },
@@ -1185,7 +1185,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
       "total_uploads": 203,
-      "total_views": 2767,
+      "total_views": 2782,
       "total_likes": 1,
       "upcoming": {
         "slot1": {
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 321,
+        "channel_id": "channel_1",
+        "slot": 2,
+        "run_date": "2026-12-27",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-27T02:45:03.886144+00:00"
+      },
+      {
         "id": 320,
         "channel_id": "channel_1",
         "slot": 1,
@@ -5609,22 +5619,12 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-20T20:31:24.685864+00:00"
-      },
-      {
-        "id": 301,
-        "channel_id": "channel_1",
-        "slot": 3,
-        "run_date": "2026-12-20",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-20T07:32:16.852984+00:00"
       }
     ]
   },
   "kpis": {
     "total_uploads": 486,
-    "total_views": 142111,
+    "total_views": 142126,
     "total_likes": 18,
     "videos_per_day": 12
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 321,
+      "channel_id": "channel_1",
+      "slot": 2,
+      "run_date": "2026-12-27",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-27T02:45:03.886144+00:00"
+    },
     {
       "id": 320,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-20T20:31:24.685864+00:00"
-    },
-    {
-      "id": 301,
-      "channel_id": "channel_1",
-      "slot": 3,
-      "run_date": "2026-12-20",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-20T07:32:16.852984+00:00"
     }
   ],
-  "last_updated": "2026-12-27T01:44:16.187577+00:00"
+  "last_updated": "2026-12-27T02:45:08.146129+00:00"
 }
