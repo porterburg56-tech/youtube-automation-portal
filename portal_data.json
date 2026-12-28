@@ -419,10 +419,10 @@
     {
       "date": "2026-12-27",
       "ch1_views": 0,
-      "ch2_views": 402,
+      "ch2_views": 401,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 402
+      "total_views": 401
     }
   ],
   "channels": {
@@ -968,6 +968,16 @@
       ],
       "runs": [
         {
+          "id": 325,
+          "channel_id": "channel_1",
+          "slot": 3,
+          "run_date": "2026-12-28",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-28T09:16:36.043468+00:00"
+        },
+        {
           "id": 324,
           "channel_id": "channel_1",
           "slot": 2,
@@ -1156,16 +1166,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-22T04:04:04.958205+00:00"
-        },
-        {
-          "id": 305,
-          "channel_id": "channel_1",
-          "slot": 1,
-          "run_date": "2026-12-21",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-21T23:30:32.971129+00:00"
         }
       ]
     },
@@ -1378,9 +1378,9 @@
         },
         {
           "date": "2026-12-27",
-          "views": 1,
+          "views": 0,
           "uploads": 1,
-          "cumulative_views": 402
+          "cumulative_views": 401
         }
       ],
       "videos": [
@@ -1391,7 +1391,7 @@
           "youtube_id": "B1JZaigs74Q",
           "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
           "tiktok_views": 5413,
-          "youtube_views": 1,
+          "youtube_views": 0,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -3345,7 +3345,7 @@
       "youtube_id": "B1JZaigs74Q",
       "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
       "tiktok_views": 5413,
-      "youtube_views": 1,
+      "youtube_views": 0,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -5421,6 +5421,16 @@
     ],
     "runs": [
       {
+        "id": 325,
+        "channel_id": "channel_1",
+        "slot": 3,
+        "run_date": "2026-12-28",
+        "status": "no_content",
+        "video_id": null,
+        "error_message": "No unposted videos found.",
+        "created_at": "2026-12-28T09:16:36.043468+00:00"
+      },
+      {
         "id": 324,
         "channel_id": "channel_1",
         "slot": 2,
@@ -5609,16 +5619,6 @@
         "video_id": null,
         "error_message": "No unposted videos found.",
         "created_at": "2026-12-22T04:04:04.958205+00:00"
-      },
-      {
-        "id": 305,
-        "channel_id": "channel_1",
-        "slot": 1,
-        "run_date": "2026-12-21",
-        "status": "no_content",
-        "video_id": null,
-        "error_message": "No unposted videos found.",
-        "created_at": "2026-12-21T23:30:32.971129+00:00"
       }
     ]
   },
@@ -5655,6 +5655,16 @@
     }
   },
   "runs": [
+    {
+      "id": 325,
+      "channel_id": "channel_1",
+      "slot": 3,
+      "run_date": "2026-12-28",
+      "status": "no_content",
+      "video_id": null,
+      "error_message": "No unposted videos found.",
+      "created_at": "2026-12-28T09:16:36.043468+00:00"
+    },
     {
       "id": 324,
       "channel_id": "channel_1",
@@ -5844,17 +5854,7 @@
       "video_id": null,
       "error_message": "No unposted videos found.",
       "created_at": "2026-12-22T04:04:04.958205+00:00"
-    },
-    {
-      "id": 305,
-      "channel_id": "channel_1",
-      "slot": 1,
-      "run_date": "2026-12-21",
-      "status": "no_content",
-      "video_id": null,
-      "error_message": "No unposted videos found.",
-      "created_at": "2026-12-21T23:30:32.971129+00:00"
     }
   ],
-  "last_updated": "2026-12-28T08:24:45.071496+00:00"
+  "last_updated": "2026-12-28T09:16:39.679200+00:00"
 }
