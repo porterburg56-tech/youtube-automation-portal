@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 488,
-    "total_views": 142153,
+    "total_views": 142157,
     "total_likes": 18,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -411,18 +411,18 @@
     {
       "date": "2026-12-27",
       "ch1_views": 0,
-      "ch2_views": 394,
+      "ch2_views": 395,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 394
+      "total_views": 395
     },
     {
       "date": "2026-12-29",
       "ch1_views": 0,
-      "ch2_views": 394,
+      "ch2_views": 395,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 394
+      "total_views": 395
     }
   ],
   "channels": {
@@ -1185,7 +1185,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
       "total_uploads": 205,
-      "total_views": 2806,
+      "total_views": 2809,
       "total_likes": 1,
       "upcoming": {
         "slot1": {
@@ -1372,15 +1372,15 @@
         },
         {
           "date": "2026-12-27",
-          "views": 1,
+          "views": 2,
           "uploads": 1,
-          "cumulative_views": 394
+          "cumulative_views": 395
         },
         {
           "date": "2026-12-29",
           "views": 0,
           "uploads": 1,
-          "cumulative_views": 394
+          "cumulative_views": 395
         }
       ],
       "videos": [
@@ -1405,7 +1405,7 @@
           "youtube_id": "B1JZaigs74Q",
           "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
           "tiktok_views": 5413,
-          "youtube_views": 1,
+          "youtube_views": 2,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -1807,6 +1807,36 @@
       ],
       "runs": [
         {
+          "id": 428,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-29",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-29T07:53:57.132314+00:00"
+        },
+        {
+          "id": 427,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-29",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-29T07:53:35.085183+00:00"
+        },
+        {
+          "id": 426,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-29",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-29T07:53:12.270558+00:00"
+        },
+        {
           "id": 425,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1975,36 +2005,6 @@
           "video_id": "Y83dYk6OMm4",
           "error_message": null,
           "created_at": "2026-12-25T21:17:50.623582+00:00"
-        },
-        {
-          "id": 408,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-25",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-25T07:23:24.185734+00:00"
-        },
-        {
-          "id": 407,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-25",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-25T07:23:02.295756+00:00"
-        },
-        {
-          "id": 406,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-25",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-25T07:22:40.780563+00:00"
         }
       ]
     },
@@ -2761,7 +2761,7 @@
       "category": "Remote Work & Side Hustles",
       "subscribers": 6,
       "total_uploads": 20,
-      "total_views": 1574,
+      "total_views": 1575,
       "total_likes": 15,
       "upcoming": {
         "slot1": {
@@ -3359,7 +3359,7 @@
       "youtube_id": "B1JZaigs74Q",
       "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
       "tiktok_views": 5413,
-      "youtube_views": 1,
+      "youtube_views": 2,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -5624,7 +5624,7 @@
   },
   "kpis": {
     "total_uploads": 488,
-    "total_views": 142153,
+    "total_views": 142157,
     "total_likes": 18,
     "videos_per_day": 12
   },
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-22T21:51:57.462409+00:00"
     }
   ],
-  "last_updated": "2026-12-29T04:48:52.522551+00:00"
+  "last_updated": "2026-12-29T07:54:01.660689+00:00"
 }
