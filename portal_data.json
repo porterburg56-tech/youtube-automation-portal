@@ -1,6 +1,6 @@
 {
   "cumulative": {
-    "total_uploads": 489,
+    "total_uploads": 490,
     "total_views": 142178,
     "total_likes": 18,
     "total_subscribers": 89,
@@ -1184,7 +1184,7 @@
       "avatar_letter": "T",
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
-      "total_uploads": 206,
+      "total_uploads": 207,
       "total_views": 2828,
       "total_likes": 1,
       "upcoming": {
@@ -1807,6 +1807,16 @@
       ],
       "runs": [
         {
+          "id": 433,
+          "channel_id": "channel_2",
+          "slot": 1,
+          "run_date": "2026-12-30",
+          "status": "success",
+          "video_id": "pQT3gUBut14",
+          "error_message": null,
+          "created_at": "2026-12-30T23:56:09.454155+00:00"
+        },
+        {
           "id": 432,
           "channel_id": "channel_2",
           "slot": 3,
@@ -1995,16 +2005,6 @@
           "video_id": "p8Tu2ifKsTQ",
           "error_message": null,
           "created_at": "2026-12-26T20:06:37.935180+00:00"
-        },
-        {
-          "id": 413,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-26",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-26T06:58:53.875313+00:00"
         }
       ]
     },
@@ -5623,7 +5623,7 @@
     ]
   },
   "kpis": {
-    "total_uploads": 489,
+    "total_uploads": 490,
     "total_views": 142178,
     "total_likes": 18,
     "videos_per_day": 12
@@ -5856,5 +5856,5 @@
       "created_at": "2026-12-24T08:13:30.817658+00:00"
     }
   ],
-  "last_updated": "2026-12-30T23:45:04.804065+00:00"
+  "last_updated": "2026-12-30T23:56:13.935188+00:00"
 }
