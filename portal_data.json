@@ -1,7 +1,7 @@
 {
   "cumulative": {
     "total_uploads": 490,
-    "total_views": 142178,
+    "total_views": 142199,
     "total_likes": 18,
     "total_subscribers": 89,
     "channels_count": 4,
@@ -395,26 +395,26 @@
     {
       "date": "2026-12-27",
       "ch1_views": 0,
-      "ch2_views": 362,
+      "ch2_views": 363,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 362
+      "total_views": 363
     },
     {
       "date": "2026-12-29",
       "ch1_views": 0,
-      "ch2_views": 367,
+      "ch2_views": 368,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 367
+      "total_views": 368
     },
     {
       "date": "2026-12-30",
       "ch1_views": 0,
-      "ch2_views": 367,
+      "ch2_views": 368,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 367
+      "total_views": 368
     }
   ],
   "channels": {
@@ -1177,7 +1177,7 @@
       "category": "Cooking & Stories (Spanish Dubbed)",
       "subscribers": 7,
       "total_uploads": 207,
-      "total_views": 2828,
+      "total_views": 2844,
       "total_likes": 1,
       "upcoming": {
         "slot1": {
@@ -1352,21 +1352,21 @@
         },
         {
           "date": "2026-12-27",
-          "views": 3,
+          "views": 4,
           "uploads": 1,
-          "cumulative_views": 362
+          "cumulative_views": 363
         },
         {
           "date": "2026-12-29",
           "views": 5,
           "uploads": 1,
-          "cumulative_views": 367
+          "cumulative_views": 368
         },
         {
           "date": "2026-12-30",
           "views": 0,
           "uploads": 2,
-          "cumulative_views": 367
+          "cumulative_views": 368
         }
       ],
       "videos": [
@@ -1419,7 +1419,7 @@
           "youtube_id": "B1JZaigs74Q",
           "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
           "tiktok_views": 5413,
-          "youtube_views": 3,
+          "youtube_views": 4,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -1793,6 +1793,36 @@
       ],
       "runs": [
         {
+          "id": 437,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-31",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-31T07:40:55.861615+00:00"
+        },
+        {
+          "id": 436,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-31",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-31T07:40:35.551352+00:00"
+        },
+        {
+          "id": 435,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2026-12-31",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2026-12-31T07:40:14.817170+00:00"
+        },
+        {
           "id": 434,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1961,36 +1991,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-27T06:50:45.301110+00:00"
-        },
-        {
-          "id": 417,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-27",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-27T06:50:21.747950+00:00"
-        },
-        {
-          "id": 416,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-27",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-27T06:49:59.312462+00:00"
-        },
-        {
-          "id": 415,
-          "channel_id": "channel_2",
-          "slot": 2,
-          "run_date": "2026-12-27",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-27T01:16:07.138515+00:00"
         }
       ]
     },
@@ -2010,7 +2010,7 @@
       "category": "Nail Art & ASMR Transformations",
       "subscribers": 76,
       "total_uploads": 104,
-      "total_views": 136731,
+      "total_views": 136736,
       "total_likes": 0,
       "upcoming": {
         "slot1": {
@@ -3373,7 +3373,7 @@
       "youtube_id": "B1JZaigs74Q",
       "title": "Creamy Blueberry Caramel Puff Pastry Dessert \u2728",
       "tiktok_views": 5413,
-      "youtube_views": 3,
+      "youtube_views": 4,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/B1JZaigs74Q/hqdefault.jpg",
@@ -5610,7 +5610,7 @@
   },
   "kpis": {
     "total_uploads": 490,
-    "total_views": 142178,
+    "total_views": 142199,
     "total_likes": 18,
     "videos_per_day": 12
   },
@@ -5842,5 +5842,5 @@
       "created_at": "2026-12-24T21:55:04.141583+00:00"
     }
   ],
-  "last_updated": "2026-12-31T03:49:03.301811+00:00"
+  "last_updated": "2026-12-31T07:40:59.968191+00:00"
 }
