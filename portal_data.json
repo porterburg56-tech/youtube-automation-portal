@@ -154,51 +154,51 @@
     },
     {
       "date": "2026-11-01",
-      "ch1_views": 223,
+      "ch1_views": 224,
       "ch2_views": 0,
       "ch3_views": 190,
       "ch4_views": 0,
-      "total_views": 413
+      "total_views": 414
     },
     {
       "date": "2026-11-02",
-      "ch1_views": 226,
+      "ch1_views": 227,
       "ch2_views": 0,
       "ch3_views": 228,
       "ch4_views": 0,
-      "total_views": 454
+      "total_views": 455
     },
     {
       "date": "2026-11-03",
-      "ch1_views": 243,
+      "ch1_views": 244,
       "ch2_views": 0,
       "ch3_views": 237,
       "ch4_views": 0,
-      "total_views": 480
+      "total_views": 481
     },
     {
       "date": "2026-11-04",
-      "ch1_views": 249,
+      "ch1_views": 250,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 249
+      "total_views": 250
     },
     {
       "date": "2026-11-10",
-      "ch1_views": 272,
+      "ch1_views": 273,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 272
+      "total_views": 273
     },
     {
       "date": "2026-11-16",
-      "ch1_views": 275,
+      "ch1_views": 276,
       "ch2_views": 0,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 275
+      "total_views": 276
     },
     {
       "date": "2026-11-28",
@@ -403,18 +403,18 @@
     {
       "date": "2026-12-30",
       "ch1_views": 0,
-      "ch2_views": 359,
+      "ch2_views": 360,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 359
+      "total_views": 360
     },
     {
       "date": "2026-12-31",
       "ch1_views": 0,
-      "ch2_views": 362,
+      "ch2_views": 366,
       "ch3_views": 0,
       "ch4_views": 0,
-      "total_views": 362
+      "total_views": 366
     }
   ],
   "channels": {
@@ -501,39 +501,39 @@
         },
         {
           "date": "2026-11-01",
-          "views": 161,
+          "views": 162,
           "uploads": 3,
-          "cumulative_views": 223
+          "cumulative_views": 224
         },
         {
           "date": "2026-11-02",
           "views": 3,
           "uploads": 3,
-          "cumulative_views": 226
+          "cumulative_views": 227
         },
         {
           "date": "2026-11-03",
           "views": 17,
           "uploads": 3,
-          "cumulative_views": 243
+          "cumulative_views": 244
         },
         {
           "date": "2026-11-04",
           "views": 6,
           "uploads": 2,
-          "cumulative_views": 249
+          "cumulative_views": 250
         },
         {
           "date": "2026-11-10",
           "views": 23,
           "uploads": 1,
-          "cumulative_views": 272
+          "cumulative_views": 273
         },
         {
           "date": "2026-11-16",
           "views": 3,
           "uploads": 1,
-          "cumulative_views": 275
+          "cumulative_views": 276
         }
       ],
       "videos": [
@@ -698,7 +698,7 @@
           "youtube_id": "TzwyYFLz8_U",
           "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
           "tiktok_views": 4477,
-          "youtube_views": 140,
+          "youtube_views": 141,
           "youtube_likes": 1,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -1358,15 +1358,15 @@
         },
         {
           "date": "2026-12-30",
-          "views": 0,
+          "views": 1,
           "uploads": 2,
-          "cumulative_views": 359
+          "cumulative_views": 360
         },
         {
           "date": "2026-12-31",
-          "views": 3,
+          "views": 6,
           "uploads": 1,
-          "cumulative_views": 362
+          "cumulative_views": 366
         }
       ],
       "videos": [
@@ -1377,7 +1377,7 @@
           "youtube_id": "kDsFy9WmCoY",
           "title": "Easy Two-Layer Chocolate Cream Biscuit Dessert \ud83c\udf6b",
           "tiktok_views": 11400,
-          "youtube_views": 3,
+          "youtube_views": 6,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/kDsFy9WmCoY/hqdefault.jpg",
@@ -1391,7 +1391,7 @@
           "youtube_id": "pQT3gUBut14",
           "title": "Steamed Mini Omelets with Spicy Garlic Sauce \u2728",
           "tiktok_views": 8249,
-          "youtube_views": 0,
+          "youtube_views": 1,
           "youtube_likes": 0,
           "youtube_comments": 0,
           "thumbnail": "https://i.ytimg.com/vi/pQT3gUBut14/hqdefault.jpg",
@@ -1793,6 +1793,36 @@
       ],
       "runs": [
         {
+          "id": 442,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2027-01-01",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2027-01-01T07:52:15.786599+00:00"
+        },
+        {
+          "id": 441,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2027-01-01",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2027-01-01T07:51:54.593690+00:00"
+        },
+        {
+          "id": 440,
+          "channel_id": "channel_2",
+          "slot": 3,
+          "run_date": "2027-01-01",
+          "status": "no_content",
+          "video_id": null,
+          "error_message": "No unposted videos found.",
+          "created_at": "2027-01-01T07:51:32.984526+00:00"
+        },
+        {
           "id": 439,
           "channel_id": "channel_2",
           "slot": 2,
@@ -1961,36 +1991,6 @@
           "video_id": null,
           "error_message": "No unposted videos found.",
           "created_at": "2026-12-28T07:42:39.827461+00:00"
-        },
-        {
-          "id": 422,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-28",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-28T07:42:18.775247+00:00"
-        },
-        {
-          "id": 421,
-          "channel_id": "channel_2",
-          "slot": 3,
-          "run_date": "2026-12-28",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-28T07:41:57.356003+00:00"
-        },
-        {
-          "id": 420,
-          "channel_id": "channel_2",
-          "slot": 2,
-          "run_date": "2026-12-28",
-          "status": "no_content",
-          "video_id": null,
-          "error_message": "No unposted videos found.",
-          "created_at": "2026-12-28T01:58:47.703663+00:00"
         }
       ]
     },
@@ -3331,7 +3331,7 @@
       "youtube_id": "kDsFy9WmCoY",
       "title": "Easy Two-Layer Chocolate Cream Biscuit Dessert \ud83c\udf6b",
       "tiktok_views": 11400,
-      "youtube_views": 3,
+      "youtube_views": 6,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/kDsFy9WmCoY/hqdefault.jpg",
@@ -3345,7 +3345,7 @@
       "youtube_id": "pQT3gUBut14",
       "title": "Steamed Mini Omelets with Spicy Garlic Sauce \u2728",
       "tiktok_views": 8249,
-      "youtube_views": 0,
+      "youtube_views": 1,
       "youtube_likes": 0,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/pQT3gUBut14/hqdefault.jpg",
@@ -3975,7 +3975,7 @@
       "youtube_id": "TzwyYFLz8_U",
       "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
       "tiktok_views": 4477,
-      "youtube_views": 140,
+      "youtube_views": 141,
       "youtube_likes": 1,
       "youtube_comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -4948,39 +4948,39 @@
       },
       {
         "date": "2026-11-01",
-        "views": 161,
+        "views": 162,
         "uploads": 3,
-        "cumulative_views": 223
+        "cumulative_views": 224
       },
       {
         "date": "2026-11-02",
         "views": 3,
         "uploads": 3,
-        "cumulative_views": 226
+        "cumulative_views": 227
       },
       {
         "date": "2026-11-03",
         "views": 17,
         "uploads": 3,
-        "cumulative_views": 243
+        "cumulative_views": 244
       },
       {
         "date": "2026-11-04",
         "views": 6,
         "uploads": 2,
-        "cumulative_views": 249
+        "cumulative_views": 250
       },
       {
         "date": "2026-11-10",
         "views": 23,
         "uploads": 1,
-        "cumulative_views": 272
+        "cumulative_views": 273
       },
       {
         "date": "2026-11-16",
         "views": 3,
         "uploads": 1,
-        "cumulative_views": 275
+        "cumulative_views": 276
       }
     ],
     "videos": [
@@ -5145,7 +5145,7 @@
         "youtube_id": "TzwyYFLz8_U",
         "title": "\ud83e\udd23 This Toddler\u2019s Dad Impression Is Too Accurate! \ud83d\ude02",
         "tiktok_views": 4477,
-        "youtube_views": 140,
+        "youtube_views": 141,
         "youtube_likes": 1,
         "youtube_comments": 0,
         "thumbnail": "https://i.ytimg.com/vi/TzwyYFLz8_U/hqdefault.jpg",
@@ -5842,5 +5842,5 @@
       "created_at": "2026-12-25T21:54:25.013234+00:00"
     }
   ],
-  "last_updated": "2027-01-01T03:56:20.165704+00:00"
+  "last_updated": "2027-01-01T07:52:20.090083+00:00"
 }
